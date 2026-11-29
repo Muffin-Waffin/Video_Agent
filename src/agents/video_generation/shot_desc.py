@@ -18,7 +18,7 @@ class ShotState(TypedDict):
     audio_duration: str
     shot_direction: NotRequired[ShotBatch]
 
-primary_llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite",temperature=0.8 , max_retries= 5)
+primary_llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash",temperature=0.8 , max_retries= 5)
 fallback_llm = ChatGroq(model="openai/gpt-oss-120b" , temperature=0.8 , max_tokens=15000)
 
 llm = primary_llm.with_fallbacks([fallback_llm])

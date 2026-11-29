@@ -1,115 +1,139 @@
 {
     "assets": [
         {
-            "asset_id": "env_sky_01",
-            "name": "Sky and Atmosphere Dome",
+            "asset_id": "env_living_room_toon",
+            "name": "Living Room",
+            "category": "environment",
+            "asset_type": "3d_model",
+            "visual_description": "A cozy stylized 3D toon living room interior environment designed with clean geometry, hand-painted textures, and thin black ink outlines tracing all mesh edges and creases. The room features wide oak floorboards, plaster walls, a large rectangular window, a low-profile plush three-seater sofa, a round wooden coffee table, and a wall sconce. Textures utilize hand-painted canvas noise, grain, and subtle brush blotches. The lighting design includes a warm amber sunlight patch projected from the window across the wall and floor, contrasting against cool blue-purple ambient shadows in unlit corners. Saturated colors follow a high-contrast toon palette with deep dark accents and bright highlights, fully compatible with Lambert material shading.",
+            "reusable": true
+        },
+        {
+            "asset_id": "env_carpet_ornate_01",
+            "name": "carpet",
+            "category": "environment",
+            "asset_type": "3d_model",
+            "visual_description": "A low-profile rectangular area rug with subtle fabric thickness and short fringed tassels on its short ends. Proportions follow a standard 3:2 floor placement ratio. Features a stylized woven texture with a central ornate medallion pattern in deep indigo, muted crimson, and warm cream. The surface includes micro-bump height map details for soft lighting responses and subtle wear along the edges to integrate naturally into indoor scene environments.",
+            "reusable": true
+        },
+        {
+            "asset_id": "env_procedural_golden_sky",
+            "name": "sky",
             "category": "environment",
             "asset_type": "procedural",
-            "visual_description": "A hemispherical atmospheric dome providing gradient skyboxes for day and golden hour lighting conditions. The day silhouette features a 4-stop vertical gradient ranging from pale icy blue (#d8ecf7) at the horizon to deep vibrant blue (#2a7fe6) at the zenith, paired with a matching blue-tinted distance fog. The golden hour variant displays a warm gradient shifting from soft peach and yellow (#ffd08a, #ffad7e) through dusty mauve and pink to deep twilight violet (#8c78c4) at the top, accompanied by warm peach-toned atmospheric haze and a prominent golden sun glow.",
+            "visual_description": "Procedural atmospheric sky dome defined by a vertical elevation color gradient for golden hour settings. Silhouetted as a vast, seamless inverted hemisphere enveloping the environment. The smooth multi-stop color palette transitions from a warm golden-peach at the horizon (#ffd08a and #ffad7e) through dusty pink-coral (#e9849a) up to a deep mauve and dark violet top sky (#443876). Includes a low-elevation sun disc (#ffd9a0) emitting a soft, diffuse golden glow (#ffab5e) with a bloom radius spanning roughly 13-26 percent of frame width. Matched with warm peach distance haze and fog (#f4c68c) that softly envelops background terrain without sharp rim lighting or specular glints. Rendered via unlit procedural shader curve interpolation.",
             "reusable": true
         },
         {
-            "asset_id": "terrain_environment_01",
-            "name": "Terrain",
-            "category": "environment",
-            "asset_type": "3d_model",
-            "visual_description": "Procedurally textured terrain asset featuring organic landscape elements, specifically detailed grass banks and river water data textures. The silhouette is expansive and undulating with natural topography. Proportions adhere to high-density texel ratios of 256 texels per meter, ensuring crisp surface fidelity. Materials include vibrant saturated lawns featuring broad soft color variations in shades of green (hex #73b23d, #8cc650, #5c9a30), sparse tufts, subtle low-frequency noise, and integrated river data textures mapping crests, troughs, and glints as short randomized arcs. The visual style is realistic, optimized for high-performance rendering with high-resolution texture mapping and anisotropic filtering support.",
-            "reusable": true
-        },
-        {
-            "asset_id": "test_environment_room_001",
-            "name": "Test Environment Room",
-            "category": "environment",
-            "asset_type": "3d_model",
-            "visual_description": "An enclosed test environment room with boxy proportions, featuring standard walls, a floor, and an overhead bare bulb casting a pool of light. The silhouette is defined by sharp internal angles and clean planar surfaces, outlined with distinct black ink lines. Materials consist of matte plastered walls with subtle color patches, a plain floor, and a warm glowing light fixture. The visual style combines stylized toon-shading with clear black outlines, optimized for a standalone toy test harness scene.",
-            "reusable": true
-        },
-        {
-            "asset_id": "stock_market_trading_floor_001",
-            "name": "stock market trading floor",
-            "category": "environment",
-            "asset_type": "3d_model",
-            "visual_description": "A bustling 3D toon trading floor environment featuring hand-painted textures with saturated colors and thin black ink outlines on all geometry edges and creases. The silhouette encompasses clustered ergonomic desk terminals, tiered computer monitors displaying glowing charts, hanging overhead bare bulbs casting pools of light, and scattered financial papers. Proportions are slightly stylized with chunky hardware and dramatic scale to emphasize the chaotic energy. Materials feature warm sunlit wooden planks and matte metallic surfaces. The color palette utilizes warm key lights contrasted with deep blue and purple shadows, with high saturation matching cartoon cinematic standards.",
-            "reusable": true
-        },
-        {
-            "asset_id": "polygon_avatars_001",
-            "name": "Polygon Avatars",
+            "asset_id": "everyman_character",
+            "name": "Everyman Character",
             "category": "living_objects",
             "asset_type": "3d_model",
-            "visual_description": "Stylized low-poly human avatars featuring distinct geometric silhouettes including officer, rifleman, kid, and townsperson types. Proportions are standardized around consistent head heights with fitted contour lines and clear facial definitions. Constructed with flat-shaded polygonal meshes, utilizing custom painted crescent textures for facial forms, and lit via controlled luma gradients with bright diffuse shading. Materials combine matte fabric colors with emissive intensity tweaks to maintain vibrant visibility in both lit and shaded conditions.",
+            "visual_description": "A stylized toon human character built with a neutral adult silhouette. The proportions feature an elliptical head shape, torso length factor of 1.1, leg length factor of 1.4, and torso width of 0.8. The limbs are clean and geometric, designed to support standard walking, standing, and sitting poses cleanly. Surface details rely on toon-shaded Lambert materials tuned with mid-grey base color (0x808080) and 0.75 emissive intensity, creating bright highlights at 0.85 luma and smooth shading around 0.75 luma. A painted crescent accent gives subtle definition to the facial plane. The visual style uses muted, everyday colors appropriate for an adaptable background townsperson.",
             "reusable": true
         },
         {
-            "asset_id": "living_objects_npcs_01",
-            "name": "NPC Character Set",
+            "asset_id": "crowd_modular_group",
+            "name": "Modular Crowd Group",
             "category": "living_objects",
-            "asset_type": "3d_model",
-            "visual_description": "Stylized NPC character set including adult, stout, and kid variants with distinct proportions. Silhouette features fitted contour heads with elliptical guidelines, standardized head-height scaling, and modular body parts supporting march, stroll, stand, sit, fall, and dress animations. Materials utilize surface atlases with stylized textures like wood, stone, and cloth. Visual style is clean and geometric, matching the toon harness specifications with consistent lighting and facing controls.",
+            "asset_type": "procedural",
+            "visual_description": "A stylized modular crowd system generated from three distinct body build templates: standard adult, stout adult, and kid shapes. Standard adults feature tall 1.4-leg to 1.1-torso proportions, stout builds have broader 0.92-width torsos with slightly shorter legs, and kid builds use compact 0.85-scale torsos. Designed for front-facing idle, strolling, and marching states with swappable components for sitting or falling. Surface styling utilizes vibrant toon-shaded outfits, simple expressive facial features with blinking and mouth variations, and modular clothing layers suited for diverse group formations.",
             "reusable": true
         },
         {
-            "asset_id": "game_developers_01",
-            "name": "Game Developers",
-            "category": "living_objects",
-            "asset_type": "3d_model",
-            "visual_description": "Stylized human character figures representing game developers, featuring a relaxed seated or standing silhouette, standard bipedal human proportions, dressed in casual everyday attire such as hoodies and t-shirts with matte fabric materials, wearing glasses and headphones as key details, rendered in a clean semi-realistic visual style with vibrant muted colors.",
-            "reusable": true
-        },
-        {
-            "asset_id": "tiny_digital_shapes_01",
-            "name": "Tiny Digital Shapes",
-            "category": "non_living_objects",
-            "asset_type": "2d_graphic",
-            "visual_description": "A collection of tiny procedural digital shapes featuring clustered circular lobes arranged in multi-layered rows with crowns. The silhouette is organic yet structured, utilizing overlapping blurred circles and smooth contours. Surface details include subtle internal gradients with lighter top-left highlights and darker bottom-right shading. Colors are based on pastel and neutral palettes with soft alpha blending, maintaining intact outlines and clean separation.",
-            "reusable": true
-        },
-        {
-            "asset_id": "polished_stones_01",
-            "name": "Polished Stones",
+            "asset_id": "retro_game_cartridge",
+            "name": "Retro Game Cartridge",
             "category": "non_living_objects",
             "asset_type": "3d_model",
-            "visual_description": "Smooth, rounded pebble silhouettes with soft low-profile proportions, featuring distinct warm lit faces colored #bf9d7f and cool shade faces colored #745a55 with almost no visible internal lines. The surface features sparse cream pebble dabs and subtle texture variation, maintaining a clean stylized painterly appearance suitable for ground scattering and shorelines.",
+            "visual_description": "A classic 1990s-style rectangular plastic game cartridge with top corner notch grips and a shallow bevel along the side edges. Proportions are roughly 1:1.3 aspect ratio with a 2cm depth. The lower edge features an open slot exposing a line of brass-gold connector pins. The front face has a large recessed central region housing a glossy paper label with vibrant retro action art. The plastic casing has a matte slate-grey finish with subtle micro-speckling texture. Visual style uses clean inked outlines along outer silhouettes and major structural seams, minimal interior shadow ramps, and sharp specular highlights on the glossy sticker.",
             "reusable": true
         },
         {
-            "asset_id": "stock_market_ticker_board_01",
-            "name": "Stock Market Ticker Board",
+            "asset_id": "gray_plastic_rectangle",
+            "name": "gray plastic rectangle",
             "category": "non_living_objects",
             "asset_type": "3d_model",
-            "visual_description": "A large, rectangular financial information display board featuring a rigid plank-built housing structure with a dark wood finish and recessed dark brown gaps. The front face consists of multiple horizontal rows organized with modular display panels, featuring glowing alphanumeric character patches for stock symbols and prices, utilizing high-contrast retro digital fonts. The surface integrates distinct watermark maps, row-median strips for separation, and dedicated camera-facing billboard layers excluded from ink outlines. Materials combine matte dark timber frames with emissive amber and green character displays.",
+            "visual_description": "A low-profile rectangular block crafted from matte gray high-density plastic, featuring crisp chamfered edges and clean right-angled corners. Proportioned like a compact modular panel with a 4:2:1 dimension ratio. The surface material exhibits a subtle, micro-fine stippled texture consistent with injection-molded polymer, capturing soft specular rim highlights along the bevels. The base color is a balanced warm-gray (#8C8A88) designed to maintain clarity under dynamic lighting, avoiding overly dark or desaturated shadows while preserving sharp edge definition.",
             "reusable": true
         },
         {
-            "asset_id": "inventory_script_terminal_01",
-            "name": "Inventory Script Terminal",
+            "asset_id": "television_screen_01",
+            "name": "Television Screen",
             "category": "non_living_objects",
             "asset_type": "3d_model",
-            "visual_description": "A sci-fi computer terminal with a rectangular upright console silhouette, featuring an angled glowing green screen at the top, a bulky physical keyboard layout with tactile rubberized keys in the center, and a heavy metallic base casing. Proportions are top-heavy with a wide monitor section sloping down to a slightly recessed control deck. Materials consist of matte dark gray brushed aluminum for the outer shell, glossy dark glass for the monitor bezels, and emissive neon green UI lines on the display. Surface details include indented panel lines, small status indicator LED lights, and visible heat ventilation grates on the back panel. The visual style is retro-futuristic cyberpunk with clean hard-surface geometry and high contrast luminescence.",
+            "visual_description": "A modern 16:9 flat-panel television screen with a slim rectangular silhouette and slightly rounded corner radii. Features a thin dark frame bezel surrounding a reflective display face, resting on a low-profile central metallic pedestal stand. Built for stylized procedural rendering, using flat color fields with minimal tonal gradients. The frame is painted in a uniform dark slate grey, while the screen face utilizes a smooth light blue-grey flat patch representing ambient glass glare. Creases and material boundaries are defined by sharp, thin ink line passes (3-5px equivalent), maintaining a clean cel-shaded look suitable for bright anime-style environments.",
             "reusable": true
         },
         {
-            "asset_id": "sun_shaft_light_rays_01",
-            "name": "Sun Shaft Light Rays",
+            "asset_id": "copper_pins_set_01",
+            "name": "copper pins",
+            "category": "non_living_objects",
+            "asset_type": "3d_model",
+            "visual_description": "A collection of small metallic copper fastening pins featuring wide, slightly domed heads and straight tapered shafts. The head diameter is twice the width of the shaft, bounded by clearly defined lit and shaded lip edges. The material uses a stylized painted matcap finish with warm reddish-brown copper midtones, broad soft highlight bands in pale warm cream covering roughly 25-30 percent of the illuminated surfaces, and warm deep brown seam tints under the heads. Shadowed areas remain above an L* 19 luma floor to prevent pitch-black gaps. Designed at high detail resolution with clean, painterly metallic shading.",
+            "reusable": true
+        },
+        {
+            "asset_id": "isopropyl_alcohol_bottle_01",
+            "name": "Isopropyl Alcohol Bottle",
+            "category": "non_living_objects",
+            "asset_type": "3d_model",
+            "visual_description": "A stylized semi-translucent plastic bottle designed for isopropyl alcohol. The silhouette is a clean cylinder tapering into a ribbed collar and topped with a bright blue flip-cap. Proportions are approximately 2.5 times taller than its diameter. The surface is a frosted off-white plastic material with moderate roughness and subtle translucency, featuring a crisp white paper label with bold royal blue typography, liquid volume measurements along the side, and standard medical safety icons. Built for an ink-line render style with crisp outlines, clean graphic details, and minimal contact shadow ramps without SSAO.",
+            "reusable": true
+        },
+        {
+            "asset_id": "cleaning_swab_01",
+            "name": "Cleaning Swab",
+            "category": "non_living_objects",
+            "asset_type": "3d_model",
+            "visual_description": "A stylized medical or detail cleaning cotton swab. It features a long, thin cylindrical plastic shaft leading to a tightly wound, rounded oblong cotton bud at one tip. Proportions emphasize a slender 20:1 handle-to-tip length ratio. The handle material is rendered in a clean, flat-shaded semi-opaque white plastic, while the tip has a soft matte cream-white appearance with minimal procedural fiber detailing. The entire asset is outlined with a thin, uniform black ink line around 3-5px equivalent width, consistent with flat-color toon shading, free of screen-space ambient occlusion, and designed to cast small, crisp directional shadows.",
+            "reusable": true
+        },
+        {
+            "asset_id": "wind_gale_vfx_01",
+            "name": "Wind Gale",
             "category": "extras",
             "asset_type": "vfx",
-            "visual_description": "Volumetric vertical light rays and dust-filled atmospheric shafts entering from an upper side angle (azimuth 75, elevation 48). Features soft, semi-transparent gradient planes with feathered edges (3-12 px soft drop-off), glowing pale yellow-white highlights blending into ambient haze, and faint internal particulate variations suitable for atmospheric interior or exterior scene backdrops.",
+            "visual_description": "A dynamic procedural wind gale particle effect featuring elongated, tapering air ribbons and subtle swirling vortex arcs. The silhouette forms sweeping, horizontal s-curves spanning 3 to 8 meters in visual length with a soft, smeared whip blur tail. Materials use additive blending with translucent alpha gradients. Colors smoothly transition depending on atmospheric light, utilizing icy cyan-whites (#d8ecf7 to #8ccbf8) under daytime skies, and shifting to soft coral-gold (#ffd08a to #ffad7e) in golden hour lighting. Features fine airborne glint specks and motion-blurred velocity streaks that stretch along the vector of the wind burst.",
             "reusable": true
         },
         {
-            "asset_id": "dust_particles_01",
-            "name": "Dust Particles",
+            "asset_id": "microscopic_moisture_droplets",
+            "name": "microscopic moisture droplets",
             "category": "extras",
             "asset_type": "vfx",
-            "visual_description": "Scattered micro-particles forming subtle, floating camera-facing cards configured to ignore world ink outlines with transparent layering, featuring soft, glowing translucent specks in warm amber and pale white tones for atmospheric depth.",
+            "visual_description": "A dense collection of microscopic spherical and slightly oblate water droplets suspended in mid-air or hovering over river surfaces. Each droplet features high-refraction glass-like transparency with pure white to warm specular glints (#fbfaf4). Under direct sunlight, droplets catch light with sharp micro-arc reflections and subtle Fresnel rim halos; under golden hour conditions, they absorb ambient sky gradients shifting between bright coral-gold and violet-blue tints. Scale ranges from sub-pixel aerosol mist particles (1.5-3px wide) to slightly larger dew globules with crisp glint points, optimized for volumetric dispersion, atmospheric mist layers, and lens condensation effects.",
             "reusable": true
         },
         {
-            "asset_id": "code_error_math_symbols_01",
-            "name": "Code Error Math Symbols",
+            "asset_id": "extra_acid_rain_effect",
+            "name": "acid rain effect",
             "category": "extras",
-            "asset_type": "3d_model",
-            "visual_description": "A collection of floating 3D mathematical symbols and syntax icons representing coding errors, featuring sharp extruded geometry, glowing red and warning orange emissive edges, metallic dark gray surfaces with subtle procedural surface scratches, and clean geometric proportions suitable for technical UI overlays.",
+            "asset_type": "vfx",
+            "visual_description": "A full-screen atmospheric weather effect depicting corrosive acid precipitation. The effect consists of dense, fast-falling vertical and slanted rain streaks with motion blur smearing, tinted in translucent neon lime and sickly yellow-green hues. At ground contact, fine chemical splashes produce expanding caustic ripple rings and bubbling sizzle particles with pale cyan-yellow highlights. The scene is enveloped in a thin, murky toxic vapor fog, creating an intensely hostile, glowing atmospheric haze.",
+            "reusable": true
+        },
+        {
+            "asset_id": "green_rust_oxidation_crust",
+            "name": "green rust oxidation crust",
+            "category": "extras",
+            "asset_type": "procedural",
+            "visual_description": "A flat procedural decal and overlay texture representing weathered verdigris and oxidation crust on aged iron surfaces. Features an irregular, splotchy silhouette with jagged, flaking edges and fine speckled erosion spots. The surface texture has a dry, matte, chalky finish with high micro-bump detail and zero metallic shine. Color palette incorporates pale verdigris green blended with shade grey (#ae9786), dark golden rust (#bd7c48), oxidized orange halos (#a46d41), and underlying dark iron accents (#4b5468). Designed to layer cleanly over metal and stone geometry with a slight emissive visual quality.",
+            "reusable": true
+        },
+        {
+            "asset_id": "dust_particles_vfx_01",
+            "name": "dust particles",
+            "category": "extras",
+            "asset_type": "vfx",
+            "visual_description": "A atmospheric volume effect composed of floating, tiny camera-facing particle quads rendered on the NOINK layer to prevent line-drawing artifacts. The cluster features micro-scale specks (0.01m to 0.04m in diameter) distributed unevenly within a 3m ambient spherical field. Materials use unlit radial soft-alpha sprites with a 28% feathered edge falloff to avoid harsh geometry borders. Color palette consists of translucent warm off-white, pale sun-bleached cream, and faint amber hues with low opacity (15-35% alpha), drifting gently to simulate ambient air currents in sunlit spaces.",
+            "reusable": true
+        },
+        {
+            "asset_id": "extras_warm_window_light_rays",
+            "name": "warm window light rays",
+            "category": "extras",
+            "asset_type": "vfx",
+            "visual_description": "A volumetric shaft of sunlight projecting at a downward 45-degree angle from a multi-pane window shape. The light ray forms an expanding trapezoidal frustum of warm golden-amber atmosphere, with distinct cast shadow streaks matching window muntin frames. Color transitions from an intense warm yellow-white core (#f2d7a4) to a soft, warm orange outer glow (#e9bf8a) with additive blending. Floating dust particles glitter softly within the high-luminance core of the shaft, fading gently near the edges with smooth density falloff and subtle bloom effects.",
             "reusable": true
         }
     ]

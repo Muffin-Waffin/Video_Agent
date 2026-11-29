@@ -1,172 +1,232 @@
 {
   "story_id": "the_glitch_that_spawned_an_entire_virtual_ecosystem",
   "assets": {
-    "env_sky_01": {
-      "asset_id": "env_sky_01",
-      "name": "Sky and Atmosphere Dome",
+    "nature_kit_rock_largeA": {
+      "asset_id": "nature_kit_rock_largeA",
+      "name": "rock largeA",
+      "category": "non_living_objects",
+      "asset_type": "3d_model",
+      "file_path": "entity_extraction/kenny/rock_largeA.glb",
+      "reusable": true,
+      "metadata": {
+        "source": "catalogue",
+        "pack": "kenney_nature-kit"
+      }
+    },
+    "furniture_kit_computerScreen": {
+      "asset_id": "furniture_kit_computerScreen",
+      "name": "computerScreen",
+      "category": "non_living_objects",
+      "asset_type": "3d_model",
+      "file_path": "entity_extraction/kenny/computerScreen.glb",
+      "reusable": true,
+      "metadata": {
+        "source": "catalogue",
+        "pack": "kenney_furniture-kit"
+      }
+    },
+    "env_sky_procedural_01": {
+      "asset_id": "env_sky_procedural_01",
+      "name": "Dynamic Sky Dome",
       "category": "environment",
       "asset_type": "procedural",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/env_sky_01.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/env_sky_procedural_01.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "A hemispherical atmospheric dome providing gradient skyboxes for day and golden hour lighting conditions. The day silhouette features a 4-stop vertical gradient ranging from pale icy blue (#d8ecf7) at the horizon to deep vibrant blue (#2a7fe6) at the zenith, paired with a matching blue-tinted distance fog. The golden hour variant displays a warm gradient shifting from soft peach and yellow (#ffd08a, #ffad7e) through dusty mauve and pink to deep twilight violet (#8c78c4) at the top, accompanied by warm peach-toned atmospheric haze and a prominent golden sun glow."
+        "visual_description": "A procedural dome environment asset featuring a four-stop elevation-based color gradient shader for dynamic day and golden hour atmospheric transitions. The silhouette is a seamless hemispherical dome enclosure with smooth gradient blending from deep zenith colors down to horizon hazes. Proportions span the entire upper viewport, utilizing curve-based color interpolation. Materials are emissive gradient shaders transitioning through specific hex stops\u2014ranging from soft blues and pale celsians for daytime, to dusty mauves, corals, pinks, lilacs, and rich sunset peaches for golden hour. Key details include integrated atmospheric fog color mapping, adjustable sun disc glow parameters, and elevation color stops that dynamically shift based on lighting configurations."
       }
     },
-    "terrain_environment_01": {
-      "asset_id": "terrain_environment_01",
-      "name": "Terrain",
+    "mountains_env_01": {
+      "asset_id": "mountains_env_01",
+      "name": "Mountains",
       "category": "environment",
       "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/terrain_environment_01.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/mountains_env_01.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "Procedurally textured terrain asset featuring organic landscape elements, specifically detailed grass banks and river water data textures. The silhouette is expansive and undulating with natural topography. Proportions adhere to high-density texel ratios of 256 texels per meter, ensuring crisp surface fidelity. Materials include vibrant saturated lawns featuring broad soft color variations in shades of green (hex #73b23d, #8cc650, #5c9a30), sparse tufts, subtle low-frequency noise, and integrated river data textures mapping crests, troughs, and glints as short randomized arcs. The visual style is realistic, optimized for high-performance rendering with high-resolution texture mapping and anisotropic filtering support."
+        "visual_description": "Distant mountain ranges featuring rugged silhouettes with sharp peaks and rolling hills, fading into the horizon with atmospheric fog ranging from warm golden tones to soft blue-grey shades. The surface exhibits procedural geological texturing with deep shaded valleys and sunlit crests, utilizing a color palette of deep purple-grey core shades (#221f2e), earthy brown ground tones, and illuminated highlights under a directional sun."
       }
     },
-    "test_environment_room_001": {
-      "asset_id": "test_environment_room_001",
-      "name": "Test Environment Room",
+    "alien_flora_env_01": {
+      "asset_id": "alien_flora_env_01",
+      "name": "Alien Flora",
+      "category": "environment",
+      "asset_type": "procedural",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/alien_flora_env_01.json",
+      "reusable": true,
+      "metadata": {
+        "source": "generated_story_asset",
+        "visual_description": "A dense, alien vegetation ground cover featuring vibrant green saturated grassy tufts and broad soft color variations on a textured base. The silhouette consists of sparse, slightly leaning blade tufts around 7 to 16 units in height interspersed with scattered small pastel-colored flower heads in shades of off-white, soft yellow, and pink with golden centers. The surface incorporates soft blotch patterns, fine procedural noise, and layered organic lobes producing a lush, otherworldly botanical carpet suitable for procedural environment generation."
+      }
+    },
+    "star_systems_env_001": {
+      "asset_id": "star_systems_env_001",
+      "name": "Star Systems Environment",
       "category": "environment",
       "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/test_environment_room_001.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/star_systems_env_001.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "An enclosed test environment room with boxy proportions, featuring standard walls, a floor, and an overhead bare bulb casting a pool of light. The silhouette is defined by sharp internal angles and clean planar surfaces, outlined with distinct black ink lines. Materials consist of matte plastered walls with subtle color patches, a plain floor, and a warm glowing light fixture. The visual style combines stylized toon-shading with clear black outlines, optimized for a standalone toy test harness scene."
+        "visual_description": "An expansive celestial environment featuring dynamic lighting presets transitioning between day and golden hour. The silhouette includes a vast starry canopy, a camera-relative sun disc with customizable elevation and azimuth parameters, layered volumetric clouds with multi-lobe structures and flat bottom fades, and procedural water data textures featuring crests, troughs, and glints. The visual style utilizes stylized two-tone shading, linear RGB multipliers, camera-relative shadow configurations, and atmospheric fog curves ranging from warm horizon gradients (#ffd08a) to deep sky blues (#2a7fe6)."
       }
     },
-    "stock_market_trading_floor_001": {
-      "asset_id": "stock_market_trading_floor_001",
-      "name": "stock market trading floor",
+    "env_galaxy_01": {
+      "asset_id": "env_galaxy_01",
+      "name": "Galaxy Environment Backdrop",
       "category": "environment",
       "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/stock_market_trading_floor_001.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/env_galaxy_01.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "A bustling 3D toon trading floor environment featuring hand-painted textures with saturated colors and thin black ink outlines on all geometry edges and creases. The silhouette encompasses clustered ergonomic desk terminals, tiered computer monitors displaying glowing charts, hanging overhead bare bulbs casting pools of light, and scattered financial papers. Proportions are slightly stylized with chunky hardware and dramatic scale to emphasize the chaotic energy. Materials feature warm sunlit wooden planks and matte metallic surfaces. The color palette utilizes warm key lights contrasted with deep blue and purple shadows, with high saturation matching cartoon cinematic standards."
+        "visual_description": "Vast celestial galaxy environment with a sprawling spiral silhouette, featuring dense star clusters, luminous nebulae with smooth gradient color transitions ranging from deep purples and blues to warm golden and orange highlights, and procedural dust clouds. The proportions are grand and immersive, wrapping around the scene as a skybox element. Materials utilize emissive shaders, volumetric particle textures, and dynamic soft lighting parameters matching golden hour and cosmic stellar illumination."
       }
     },
-    "polygon_avatars_001": {
-      "asset_id": "polygon_avatars_001",
-      "name": "Polygon Avatars",
+    "procedurally_generated_galaxies_01": {
+      "asset_id": "procedurally_generated_galaxies_01",
+      "name": "Procedurally Generated Galaxies",
+      "category": "environment",
+      "asset_type": "3d_model",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/procedurally_generated_galaxies_01.json",
+      "reusable": true,
+      "metadata": {
+        "source": "generated_story_asset",
+        "visual_description": "Vast, swirling celestial structures featuring dense core bulges with multi-lobed cloud formations and radiant crowning halos. The silhouette showcases sweeping spiral arms built from cascading star clusters, cosmic dust lanes, and shimmering volumetric nebulae. Materials incorporate high-resolution procedural data textures with layered opacity gradients, glowing emissive points, and subtle crystalline glints. The color palette spans ethereal day-sky gradients and rich golden-hour hues, blending deep cosmic indigos and purples with luminous stellar golds, soft warm oranges, and vibrant cyan highlights."
+      }
+    },
+    "living_object_developer_01": {
+      "asset_id": "living_object_developer_01",
+      "name": "Developers",
       "category": "living_objects",
       "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/polygon_avatars_001.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/living_object_developer_01.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "Stylized low-poly human avatars featuring distinct geometric silhouettes including officer, rifleman, kid, and townsperson types. Proportions are standardized around consistent head heights with fitted contour lines and clear facial definitions. Constructed with flat-shaded polygonal meshes, utilizing custom painted crescent textures for facial forms, and lit via controlled luma gradients with bright diffuse shading. Materials combine matte fabric colors with emissive intensity tweaks to maintain vibrant visibility in both lit and shaded conditions."
+        "visual_description": "A stylized human character silhouette representing a 3D asset designer and developer. It features standard bipedal human proportions, wearing casual work attire including a hooded sweatshirt, jeans, and sneakers. The materials consist of soft fabric textures with procedural noise shaders, neutral grey and dark blue tones, and matte finishes. Key details include posture leaning forward slightly, holding a digital input device, and short stylized hair. The asset is fully rigged and reusable across various scene populations."
       }
     },
-    "living_objects_npcs_01": {
-      "asset_id": "living_objects_npcs_01",
-      "name": "NPC Character Set",
+    "everyman_character_01": {
+      "asset_id": "everyman_character_01",
+      "name": "Everyman Character",
       "category": "living_objects",
       "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/living_objects_npcs_01.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/everyman_character_01.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "Stylized NPC character set including adult, stout, and kid variants with distinct proportions. Silhouette features fitted contour heads with elliptical guidelines, standardized head-height scaling, and modular body parts supporting march, stroll, stand, sit, fall, and dress animations. Materials utilize surface atlases with stylized textures like wood, stone, and cloth. Visual style is clean and geometric, matching the toon harness specifications with consistent lighting and facing controls."
+        "visual_description": "An everyday character featuring a balanced humanoid silhouette with adjustable builds including adult, stout, and kid variants. Proportions follow standard head height guides with defined torso and leg scaling. Materials utilize a shaded surface finish with specific emissive intensity to maintain balanced luma across lit and shaded faces. The style is clean and toon-shaded, featuring painted crescents to carry form and expression, making it fully reusable across various narrative roles."
       }
     },
-    "game_developers_01": {
-      "asset_id": "game_developers_01",
-      "name": "Game Developers",
-      "category": "living_objects",
-      "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/game_developers_01.json",
-      "reusable": true,
-      "metadata": {
-        "source": "generated_story_asset",
-        "visual_description": "Stylized human character figures representing game developers, featuring a relaxed seated or standing silhouette, standard bipedal human proportions, dressed in casual everyday attire such as hoodies and t-shirts with matte fabric materials, wearing glasses and headphones as key details, rendered in a clean semi-realistic visual style with vibrant muted colors."
-      }
-    },
-    "tiny_digital_shapes_01": {
-      "asset_id": "tiny_digital_shapes_01",
-      "name": "Tiny Digital Shapes",
+    "non_living_objects_photograph_001": {
+      "asset_id": "non_living_objects_photograph_001",
+      "name": "Photograph",
       "category": "non_living_objects",
+      "asset_type": "3d_model",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/non_living_objects_photograph_001.json",
+      "reusable": true,
+      "metadata": {
+        "source": "generated_story_asset",
+        "visual_description": "A rectangular photographic print featuring a thin paper silhouette with slightly rounded soft corners. Proportions follow standard photographic aspect ratios with a flat profile and subtle glossy or matte paper surface texture. The color palette depends on the captured scene, rendered with realistic photographic contrast, fine grain details, and clean border edges. Highly reusable as a generic prop in interior or document-based scenes."
+      }
+    },
+    "memory_limit_storage_barriers_01": {
+      "asset_id": "memory_limit_storage_barriers_01",
+      "name": "Memory Limit Storage Barriers",
+      "category": "non_living_objects",
+      "asset_type": "3d_model",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/memory_limit_storage_barriers_01.json",
+      "reusable": true,
+      "metadata": {
+        "source": "generated_story_asset",
+        "visual_description": "Procedurally generated technical boundary markers with rectangular silhouettes and strict geometric proportions. Designed to represent memory thresholds in a simulated engine space, featuring clean planar surfaces, clear mathematical grid markings, and sharp procedural ink-style outlines. The material finish is matte and computational, utilizing calculated color bands and strict memory budget textures without dynamic lighting complexity, ensuring low overhead and sharp readability."
+      }
+    },
+    "non_living_objects_hard_drive_001": {
+      "asset_id": "non_living_objects_hard_drive_001",
+      "name": "Hard Drive",
+      "category": "non_living_objects",
+      "asset_type": "3d_model",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/non_living_objects_hard_drive_001.json",
+      "reusable": true,
+      "metadata": {
+        "source": "generated_story_asset",
+        "visual_description": "A compact rectangular external hard drive featuring a low-profile silhouette with slightly rounded corners and clean geometric proportions. The primary material is brushed dark gray metal with a matte finish, complemented by a sleek black plastic base. Key details include a subtle LED status indicator light on the front edge and a small recessed USB-C port on the back panel. The surface has micro-texture details consistent with brushed metal atlases. The asset follows a stylized PBR look with no screen-space ambient occlusion, utilizing crisp edge outlines and clean contact shadow gradients suitable for procedural generation."
+      }
+    },
+    "seed_number_extra": {
+      "asset_id": "seed_number_extra",
+      "name": "Seed Number",
+      "category": "extras",
+      "asset_type": "procedural",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/seed_number_extra.json",
+      "reusable": true,
+      "metadata": {
+        "source": "generated_story_asset",
+        "visual_description": "A programmatic numerical identifier displaying crisp typographic digits used for procedural generation parameters. The silhouette is clean and sharp, maintaining high legibility against varied backgrounds. Proportions follow standard UI or technical overlay formatting with a balanced aspect ratio. The surface material appears as a flat, unshaded vector graphic rendered in high-contrast monochrome or solid primary colors, featuring no complex textures or outlines to ensure clarity."
+      }
+    },
+    "math_formula_01": {
+      "asset_id": "math_formula_01",
+      "name": "Mathematical Formula",
+      "category": "extras",
       "asset_type": "2d_graphic",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/tiny_digital_shapes_01.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/math_formula_01.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "A collection of tiny procedural digital shapes featuring clustered circular lobes arranged in multi-layered rows with crowns. The silhouette is organic yet structured, utilizing overlapping blurred circles and smooth contours. Surface details include subtle internal gradients with lighter top-left highlights and darker bottom-right shading. Colors are based on pastel and neutral palettes with soft alpha blending, maintaining intact outlines and clean separation."
+        "visual_description": "A flat 2D graphic displaying a mathematical formula featuring GLSL shader code syntax and linear luminance parameters. The silhouette is rectangular with sharp edges, proportioned like a technical document overlay or floating HUD element. The material mimics crisp digital ink rendered on a semi-transparent dark backdrop. Colors consist of high-contrast white and light grey monospace text with subtle cyan and orange highlighting for variable tokens and mathematical operators. The visual style is clean, technical, and precise, optimized for procedural display."
       }
     },
-    "polished_stones_01": {
-      "asset_id": "polished_stones_01",
-      "name": "Polished Stones",
-      "category": "non_living_objects",
-      "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/polished_stones_01.json",
+    "code_script_01": {
+      "asset_id": "code_script_01",
+      "name": "Code",
+      "category": "extras",
+      "asset_type": "2d_graphic",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/code_script_01.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "Smooth, rounded pebble silhouettes with soft low-profile proportions, featuring distinct warm lit faces colored #bf9d7f and cool shade faces colored #745a55 with almost no visible internal lines. The surface features sparse cream pebble dabs and subtle texture variation, maintaining a clean stylized painterly appearance suitable for ground scattering and shorelines."
+        "visual_description": "A structured plain text document representation showcasing programmatic syntax and configuration parameters with clear alphanumeric characters, monospaced proportions, dark background with glowing syntax-highlighted text in blue, green, and white, featuring sharp lines and clean typography suitable for UI overlays and texture display."
       }
     },
-    "stock_market_ticker_board_01": {
-      "asset_id": "stock_market_ticker_board_01",
-      "name": "Stock Market Ticker Board",
-      "category": "non_living_objects",
-      "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/stock_market_ticker_board_01.json",
-      "reusable": true,
-      "metadata": {
-        "source": "generated_story_asset",
-        "visual_description": "A large, rectangular financial information display board featuring a rigid plank-built housing structure with a dark wood finish and recessed dark brown gaps. The front face consists of multiple horizontal rows organized with modular display panels, featuring glowing alphanumeric character patches for stock symbols and prices, utilizing high-contrast retro digital fonts. The surface integrates distinct watermark maps, row-median strips for separation, and dedicated camera-facing billboard layers excluded from ink outlines. Materials combine matte dark timber frames with emissive amber and green character displays."
-      }
-    },
-    "inventory_script_terminal_01": {
-      "asset_id": "inventory_script_terminal_01",
-      "name": "Inventory Script Terminal",
-      "category": "non_living_objects",
-      "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/inventory_script_terminal_01.json",
-      "reusable": true,
-      "metadata": {
-        "source": "generated_story_asset",
-        "visual_description": "A sci-fi computer terminal with a rectangular upright console silhouette, featuring an angled glowing green screen at the top, a bulky physical keyboard layout with tactile rubberized keys in the center, and a heavy metallic base casing. Proportions are top-heavy with a wide monitor section sloping down to a slightly recessed control deck. Materials consist of matte dark gray brushed aluminum for the outer shell, glossy dark glass for the monitor bezels, and emissive neon green UI lines on the display. Surface details include indented panel lines, small status indicator LED lights, and visible heat ventilation grates on the back panel. The visual style is retro-futuristic cyberpunk with clean hard-surface geometry and high contrast luminescence."
-      }
-    },
-    "sun_shaft_light_rays_01": {
-      "asset_id": "sun_shaft_light_rays_01",
-      "name": "Sun Shaft Light Rays",
+    "light_rays_vfx_01": {
+      "asset_id": "light_rays_vfx_01",
+      "name": "Light Rays and Glow Effect",
       "category": "extras",
       "asset_type": "vfx",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/sun_shaft_light_rays_01.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/light_rays_vfx_01.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "Volumetric vertical light rays and dust-filled atmospheric shafts entering from an upper side angle (azimuth 75, elevation 48). Features soft, semi-transparent gradient planes with feathered edges (3-12 px soft drop-off), glowing pale yellow-white highlights blending into ambient haze, and faint internal particulate variations suitable for atmospheric interior or exterior scene backdrops."
+        "visual_description": "Volumetric light rays and atmospheric glow effect featuring soft ethereal beams with high luminance thresholds. The silhouette consists of directional volumetric shafts accompanied by flat additive halo sprites around bright emission points like sun discs and lamps. Proportions are calibrated for wide environmental haze with sharp core brightness fading smoothly outward. Materials utilize HDR emissive colors with additive blending, no depth writing, and disabled fog to produce crisp, glowing highlights. Colors range from intense warm white to golden hues (3.0, 2.6, 2.0 HDR values), avoiding dull grey shades and achieving peak white exposure values near 1.0."
       }
     },
-    "dust_particles_01": {
-      "asset_id": "dust_particles_01",
-      "name": "Dust Particles",
+    "viewpoint_force_math_resolution_01": {
+      "asset_id": "viewpoint_force_math_resolution_01",
+      "name": "Viewpoint Force Math Resolution",
+      "category": "extras",
+      "asset_type": "2d_graphic",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/viewpoint_force_math_resolution_01.json",
+      "reusable": true,
+      "metadata": {
+        "source": "generated_story_asset",
+        "visual_description": "A stylized atmospheric cloud element featuring a chain of round lobes that is largest in the middle, topped with a dense cauliflower crown and possessing a flat bottom silhouette. Proportions range between 100 to 640 pixels wide at 1080 resolution, designed with clean stylized borders where most instances lack an outline, while distant smaller variations feature a crisp ink rim accent. The material utilizes soft volumetric shading with matte painted-edge ramps calibrated for low magnification texture density."
+      }
+    },
+    "infinite_illusion_001": {
+      "asset_id": "infinite_illusion_001",
+      "name": "infinite illusion",
       "category": "extras",
       "asset_type": "vfx",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/dust_particles_01.json",
+      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/infinite_illusion_001.json",
       "reusable": true,
       "metadata": {
         "source": "generated_story_asset",
-        "visual_description": "Scattered micro-particles forming subtle, floating camera-facing cards configured to ignore world ink outlines with transparent layering, featuring soft, glowing translucent specks in warm amber and pale white tones for atmospheric depth."
-      }
-    },
-    "code_error_math_symbols_01": {
-      "asset_id": "code_error_math_symbols_01",
-      "name": "Code Error Math Symbols",
-      "category": "extras",
-      "asset_type": "3d_model",
-      "file_path": "stories/the_glitch_that_spawned_an_entire_virtual_ecosystem/assets/code_error_math_symbols_01.json",
-      "reusable": true,
-      "metadata": {
-        "source": "generated_story_asset",
-        "visual_description": "A collection of floating 3D mathematical symbols and syntax icons representing coding errors, featuring sharp extruded geometry, glowing red and warning orange emissive edges, metallic dark gray surfaces with subtle procedural surface scratches, and clean geometric proportions suitable for technical UI overlays."
+        "visual_description": "An abstract surreal visual effect characterized by recursive, floating geometric planes and layered ethereal silhouettes. The overall silhouette is shifting and multi-layered, featuring concentric glowing outlines and depth-aware contour bands. Proportions are expansive and atmospheric, blending fluid water-like crest textures and stylized cloud lobes with sharp ink-like edge lines. Materials appear semi-translucent with high-contrast edge definitions, featuring deep indigo and slate-blue base tones accented by golden sunlight hues and pale glints. The visual style is heavily illustrative yet grounded in three-dimensional depth, utilizing stylized post-processing outlines and clean alpha cut-outs."
       }
     }
   }

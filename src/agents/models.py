@@ -172,26 +172,37 @@ class CameraKeyframe(BaseModel):
 class CharacterPlacement(BaseModel):
     asset_id: str
     position: tuple[float, float, float]
+    end_position: tuple[float, float, float] | None = None
     scale: float = 1.0
-    expression: str = "neutral"
+    expression: Literal["neutral", "shock", "smug", "angry", "happy"] = "neutral"
+    motion: Literal["idle", "walk", "jump", "recoil"] = "idle"
     pose: str = "idle"
     facing: str = "front"
+
+
+class BeatAction(BaseModel):
+    target_id: str
+    action_type: Literal["walk", "react", "point", "shake", "appear"] = "react"
+    trigger_word: str = ""
+    start_frame: int = 0
+    end_frame: int = 30
 
 
 class ShotPlan(BaseModel):
     shot_id: str
     start_frame: int
     end_frame: int
+    narration_line: str = ""
+    visual_beat: str = ""
 
     environment_id: str
-    lighting: str
-    # duration : int
+    lighting: Literal["day", "golden", "night_neon", "studio"] = "day"
     camera: list[CameraKeyframe]
     characters: list[CharacterPlacement]
 
-    actions: list[dict]
-    effects: list[str]
-    transition: str
+    actions: list[BeatAction] = Field(default_factory=list)
+    effects: list[Literal["none", "flash", "speedlines", "particles"]] = Field(default_factory=list)
+    transition: Literal["cut", "xfade", "flash"] = "cut"
 
 class ShotBatch(BaseModel):
     shots : list[ShotPlan]

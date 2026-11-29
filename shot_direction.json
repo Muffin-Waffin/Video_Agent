@@ -3,9 +3,11 @@
         {
             "shot_id": "shot_01",
             "start_frame": 0,
-            "end_frame": 180,
-            "environment_id": "test_environment_room_001",
-            "lighting": "day",
+            "end_frame": 60,
+            "narration_line": "We all did it, but did blowing into old game cartridges actually ruin them forever?",
+            "visual_beat": "Everyman character holds a retro game cartridge in a cozy living room, staring intently at it.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "golden",
             "camera": [
                 {
                     "frame": 0,
@@ -16,136 +18,396 @@
                     ],
                     "look_at": [
                         0.0,
-                        1.0,
+                        1.2,
                         0.0
                     ],
                     "fov": 45.0,
                     "roll": 0.0,
                     "easing": "ease-out"
                 },
+                {
+                    "frame": 60,
+                    "position": [
+                        0.0,
+                        1.5,
+                        3.5
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.2,
+                        0.0
+                    ],
+                    "fov": 45.0,
+                    "roll": 0.0,
+                    "easing": "ease-in-out"
+                }
+            ],
+            "characters": [
+                {
+                    "asset_id": "everyman_character",
+                    "position": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "end_position": null,
+                    "scale": 1.0,
+                    "expression": "shock",
+                    "motion": "idle",
+                    "pose": "standing holding cartridge",
+                    "facing": "forward"
+                }
+            ],
+            "actions": [
+                {
+                    "target_id": "everyman_character",
+                    "action_type": "react",
+                    "trigger_word": "ruin",
+                    "start_frame": 40,
+                    "end_frame": 60
+                }
+            ],
+            "effects": [
+                "particles"
+            ],
+            "transition": "cut"
+        },
+        {
+            "shot_id": "shot_02",
+            "start_frame": 60,
+            "end_frame": 120,
+            "narration_line": "Back in nineteen eighty-five, living room carpets were war zones and gray plastic rectangles held the key to pixelated salvation.",
+            "visual_beat": "Wide view of the living room featuring a classic carpet and television screen.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "day",
+            "camera": [
+                {
+                    "frame": 60,
+                    "position": [
+                        -1.0,
+                        1.8,
+                        4.5
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    "fov": 50.0,
+                    "roll": 0.0,
+                    "easing": "ease-out"
+                },
+                {
+                    "frame": 120,
+                    "position": [
+                        1.0,
+                        1.8,
+                        4.0
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    "fov": 50.0,
+                    "roll": 0.0,
+                    "easing": "ease-in-out"
+                }
+            ],
+            "characters": [],
+            "actions": [],
+            "effects": [
+                "none"
+            ],
+            "transition": "xfade"
+        },
+        {
+            "shot_id": "shot_03",
+            "start_frame": 120,
+            "end_frame": 180,
+            "narration_line": "When the screen flashed gray, the ritual was automatic.",
+            "visual_beat": "Television screen displaying a gray flash inside the toon room.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "day",
+            "camera": [
+                {
+                    "frame": 120,
+                    "position": [
+                        0.0,
+                        1.4,
+                        2.5
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.2,
+                        0.0
+                    ],
+                    "fov": 40.0,
+                    "roll": 0.0,
+                    "easing": "ease-out"
+                },
+                {
+                    "frame": 180,
+                    "position": [
+                        0.0,
+                        1.4,
+                        2.3
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.2,
+                        0.0
+                    ],
+                    "fov": 40.0,
+                    "roll": 0.0,
+                    "easing": "ease-in-out"
+                }
+            ],
+            "characters": [],
+            "actions": [],
+            "effects": [
+                "flash"
+            ],
+            "transition": "flash"
+        },
+        {
+            "shot_id": "shot_04",
+            "start_frame": 180,
+            "end_frame": 240,
+            "narration_line": "Pull it out. Take a deep breath. Exhale a direct gale-force wind straight into the slot.",
+            "visual_beat": "Everyman character blows wind into a retro game cartridge, releasing a wind gale effect.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "day",
+            "camera": [
                 {
                     "frame": 180,
                     "position": [
                         0.0,
                         1.5,
-                        3.2
+                        2.0
                     ],
                     "look_at": [
                         0.0,
-                        1.0,
+                        1.3,
                         0.0
                     ],
-                    "fov": 45.0,
-                    "roll": 0.0,
-                    "easing": "ease-out"
-                }
-            ],
-            "characters": [
-                {
-                    "asset_id": "polygon_avatars_001",
-                    "position": [
-                        0.0,
-                        0.0,
-                        0.0
-                    ],
-                    "scale": 1.0,
-                    "expression": "neutral",
-                    "pose": "standing",
-                    "facing": "forward"
-                }
-            ],
-            "actions": [
-                {
-                    "description": "Avatar stands still while glowing digital currency shapes float around its head."
-                }
-            ],
-            "effects": [
-                "dust_particles_01",
-                "sun_shaft_light_rays_01"
-            ],
-            "transition": "hard_cut"
-        },
-        {
-            "shot_id": "shot_02",
-            "start_frame": 180,
-            "end_frame": 360,
-            "environment_id": "test_environment_room_001",
-            "lighting": "golden",
-            "camera": [
-                {
-                    "frame": 180,
-                    "position": [
-                        -2.0,
-                        2.0,
-                        3.0
-                    ],
-                    "look_at": [
-                        0.0,
-                        1.0,
-                        0.0
-                    ],
-                    "fov": 50.0,
+                    "fov": 35.0,
                     "roll": 0.0,
                     "easing": "ease-out"
                 },
                 {
-                    "frame": 360,
+                    "frame": 240,
                     "position": [
-                        -1.5,
-                        1.8,
-                        2.5
+                        0.0,
+                        1.5,
+                        1.8
                     ],
                     "look_at": [
                         0.0,
-                        1.0,
+                        1.3,
                         0.0
                     ],
-                    "fov": 50.0,
+                    "fov": 35.0,
                     "roll": 0.0,
-                    "easing": "ease-out"
+                    "easing": "ease-in-out"
                 }
             ],
             "characters": [
                 {
-                    "asset_id": "game_developers_01",
+                    "asset_id": "everyman_character",
                     "position": [
                         0.0,
                         0.0,
                         0.0
                     ],
+                    "end_position": null,
                     "scale": 1.0,
-                    "expression": "shocked",
-                    "pose": "seated",
+                    "expression": "neutral",
+                    "motion": "idle",
+                    "pose": "blowing into cartridge",
                     "facing": "forward"
                 }
             ],
             "actions": [
                 {
-                    "description": "Game developer leans forward in front of an inventory script terminal, staring at the screen in disbelief."
+                    "target_id": "everyman_character",
+                    "action_type": "point",
+                    "trigger_word": "Exhale",
+                    "start_frame": 200,
+                    "end_frame": 240
                 }
             ],
             "effects": [
-                "dust_particles_01"
+                "speedlines"
             ],
-            "transition": "crossfade"
+            "transition": "cut"
         },
         {
-            "shot_id": "shot_03",
-            "start_frame": 360,
-            "end_frame": 750,
-            "environment_id": "terrain_environment_01",
-            "lighting": "day",
+            "shot_id": "shot_05",
+            "start_frame": 240,
+            "end_frame": 300,
+            "narration_line": "Push it back in. It worked. But we weren't fixing anything. We were launching a microscopic assault.",
+            "visual_beat": "Close up of microscopic moisture droplets and copper pins inside the cartridge slot.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "night_neon",
             "camera": [
                 {
-                    "frame": 360,
+                    "frame": 240,
                     "position": [
                         0.0,
-                        3.0,
-                        6.0
+                        1.0,
+                        1.5
                     ],
                     "look_at": [
                         0.0,
                         1.0,
+                        0.0
+                    ],
+                    "fov": 30.0,
+                    "roll": 0.0,
+                    "easing": "ease-out"
+                },
+                {
+                    "frame": 300,
+                    "position": [
+                        0.0,
+                        1.0,
+                        1.2
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    "fov": 30.0,
+                    "roll": 0.0,
+                    "easing": "ease-in-out"
+                }
+            ],
+            "characters": [],
+            "actions": [],
+            "effects": [
+                "particles"
+            ],
+            "transition": "cut"
+        },
+        {
+            "shot_id": "shot_06",
+            "start_frame": 300,
+            "end_frame": 390,
+            "narration_line": "Human breath is loaded with warm moisture, sugars, and acids. Firing that tropical storm into a cartridge slot sent tiny droplets crashing onto delicate copper pins like microscopic acid rain.",
+            "visual_beat": "Microscopic view of moisture droplets landing on copper pins, creating acid rain effects.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "night_neon",
+            "camera": [
+                {
+                    "frame": 300,
+                    "position": [
+                        0.0,
+                        0.8,
+                        1.2
+                    ],
+                    "look_at": [
+                        0.0,
+                        0.8,
+                        0.0
+                    ],
+                    "fov": 25.0,
+                    "roll": 0.0,
+                    "easing": "ease-out"
+                },
+                {
+                    "frame": 390,
+                    "position": [
+                        0.0,
+                        0.8,
+                        1.0
+                    ],
+                    "look_at": [
+                        0.0,
+                        0.8,
+                        0.0
+                    ],
+                    "fov": 25.0,
+                    "roll": 0.0,
+                    "easing": "ease-in-out"
+                }
+            ],
+            "characters": [],
+            "actions": [],
+            "effects": [
+                "particles"
+            ],
+            "transition": "cut"
+        },
+        {
+            "shot_id": "shot_07",
+            "start_frame": 390,
+            "end_frame": 480,
+            "narration_line": "Instantly, the oxygen went to work. The copper began to oxidize, forming a stubborn, insulating crust of green rust that blocked electrical signals entirely.",
+            "visual_beat": "Copper pins developing a layer of green rust oxidation crust under chemical attack.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "night_neon",
+            "camera": [
+                {
+                    "frame": 390,
+                    "position": [
+                        0.0,
+                        1.0,
+                        1.3
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    "fov": 28.0,
+                    "roll": 0.0,
+                    "easing": "ease-out"
+                },
+                {
+                    "frame": 480,
+                    "position": [
+                        0.0,
+                        1.0,
+                        1.1
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.0,
+                        0.0
+                    ],
+                    "fov": 28.0,
+                    "roll": 0.0,
+                    "easing": "ease-in-out"
+                }
+            ],
+            "characters": [],
+            "actions": [],
+            "effects": [
+                "particles"
+            ],
+            "transition": "cut"
+        },
+        {
+            "shot_id": "shot_08",
+            "start_frame": 480,
+            "end_frame": 540,
+            "narration_line": "Blowing only cleared the dust temporarily by adding more future corrosion.",
+            "visual_beat": "Everyman character looking confused as dust particles float around a corroded cartridge.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "golden",
+            "camera": [
+                {
+                    "frame": 480,
+                    "position": [
+                        0.0,
+                        1.4,
+                        2.5
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.2,
                         0.0
                     ],
                     "fov": 40.0,
@@ -153,86 +415,66 @@
                     "easing": "ease-out"
                 },
                 {
-                    "frame": 750,
+                    "frame": 540,
                     "position": [
                         0.0,
-                        2.0,
-                        3.5
+                        1.4,
+                        2.2
                     ],
                     "look_at": [
                         0.0,
-                        1.0,
+                        1.2,
                         0.0
                     ],
                     "fov": 40.0,
                     "roll": 0.0,
-                    "easing": "ease-out"
+                    "easing": "ease-in-out"
                 }
             ],
             "characters": [
                 {
-                    "asset_id": "polygon_avatars_001",
+                    "asset_id": "everyman_character",
                     "position": [
-                        -1.0,
+                        0.0,
                         0.0,
                         0.0
                     ],
+                    "end_position": null,
                     "scale": 1.0,
-                    "expression": "neutral",
-                    "pose": "stroll",
-                    "facing": "right"
-                },
-                {
-                    "asset_id": "npcs_01",
-                    "position": [
-                        1.0,
-                        0.0,
-                        0.0
-                    ],
-                    "scale": 1.0,
-                    "expression": "neutral",
-                    "pose": "stroll",
-                    "facing": "left"
+                    "expression": "shock",
+                    "motion": "idle",
+                    "pose": "holding damaged cartridge",
+                    "facing": "forward"
                 }
             ],
             "actions": [
                 {
-                    "description": "Avatars stop wandering, approach each other, draw tiny digital shapes in the air, and trade them back and forth."
+                    "target_id": "everyman_character",
+                    "action_type": "react",
+                    "trigger_word": "corrosion",
+                    "start_frame": 510,
+                    "end_frame": 540
                 }
             ],
             "effects": [
-                "dust_particles_01"
+                "particles"
             ],
-            "transition": "crossfade"
+            "transition": "xfade"
         },
         {
-            "shot_id": "shot_04",
-            "start_frame": 750,
-            "end_frame": 1050,
-            "environment_id": "test_environment_room_001",
-            "lighting": "golden",
+            "shot_id": "shot_09",
+            "start_frame": 540,
+            "end_frame": 630,
+            "narration_line": "Nintendo and hardware preservationists later warned against the practice, proving that mechanical friction and proper isopropyl alcohol cleaning were far superior.",
+            "visual_beat": "An isopropyl alcohol bottle and cleaning swab resting neatly next to a retro game cartridge.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "studio",
             "camera": [
                 {
-                    "frame": 750,
+                    "frame": 540,
                     "position": [
                         0.0,
-                        1.6,
-                        2.5
-                    ],
-                    "look_at": [
-                        0.0,
-                        1.0,
-                        0.0
-                    ],
-                    "fov": 45.0,
-                    "roll": 0.0,
-                    "easing": "ease-out"
-                },
-                {
-                    "frame": 1050,
-                    "position": [
-                        0.0,
-                        1.6,
+                        1.2,
                         2.0
                     ],
                     "look_at": [
@@ -240,174 +482,105 @@
                         1.0,
                         0.0
                     ],
-                    "fov": 45.0,
+                    "fov": 35.0,
                     "roll": 0.0,
                     "easing": "ease-out"
-                }
-            ],
-            "characters": [
+                },
                 {
-                    "asset_id": "game_developers_01",
+                    "frame": 630,
                     "position": [
                         0.0,
-                        0.0,
-                        0.0
-                    ],
-                    "scale": 1.0,
-                    "expression": "concerned",
-                    "pose": "standing",
-                    "facing": "forward"
-                }
-            ],
-            "actions": [
-                {
-                    "description": "Developer interacts with the inventory script terminal as glowing red error math symbols pop up near the screen."
-                }
-            ],
-            "effects": [
-                "code_error_math_symbols_01"
-            ],
-            "transition": "crossfade"
-        },
-        {
-            "shot_id": "shot_05",
-            "start_frame": 1050,
-            "end_frame": 1350,
-            "environment_id": "terrain_environment_01",
-            "lighting": "day",
-            "camera": [
-                {
-                    "frame": 1050,
-                    "position": [
-                        0.0,
-                        2.5,
-                        5.0
+                        1.2,
+                        1.8
                     ],
                     "look_at": [
                         0.0,
                         1.0,
                         0.0
                     ],
-                    "fov": 45.0,
+                    "fov": 35.0,
                     "roll": 0.0,
-                    "easing": "ease-out"
-                },
+                    "easing": "ease-in-out"
+                }
+            ],
+            "characters": [],
+            "actions": [],
+            "effects": [
+                "none"
+            ],
+            "transition": "cut"
+        },
+        {
+            "shot_id": "shot_10",
+            "start_frame": 630,
+            "end_frame": 720,
+            "narration_line": "So that ancient breath didn't save your save file. It was slowly dissolving it.",
+            "visual_beat": "Everyman character dropping his head in realization as the cartridge slowly dissolves in a comedic stylized effect.",
+            "environment_id": "env_living_room_toon",
+            "lighting": "golden",
+            "camera": [
                 {
-                    "frame": 1350,
+                    "frame": 630,
                     "position": [
                         0.0,
-                        1.8,
+                        1.5,
                         3.0
                     ],
                     "look_at": [
                         0.0,
-                        1.0,
+                        1.2,
                         0.0
                     ],
                     "fov": 45.0,
                     "roll": 0.0,
                     "easing": "ease-out"
+                },
+                {
+                    "frame": 720,
+                    "position": [
+                        0.0,
+                        1.5,
+                        2.5
+                    ],
+                    "look_at": [
+                        0.0,
+                        1.2,
+                        0.0
+                    ],
+                    "fov": 45.0,
+                    "roll": 0.0,
+                    "easing": "ease-in-out"
                 }
             ],
             "characters": [
                 {
-                    "asset_id": "npcs_01",
+                    "asset_id": "everyman_character",
                     "position": [
                         0.0,
                         0.0,
                         0.0
                     ],
+                    "end_position": null,
                     "scale": 1.0,
-                    "expression": "panicked",
-                    "pose": "stroll",
+                    "expression": "angry",
+                    "motion": "idle",
+                    "pose": "defeated posture",
                     "facing": "forward"
                 }
             ],
             "actions": [
                 {
-                    "description": "NPCs gather polished stones from the ground, assigning arbitrary values and organizing into a chaotic market structure."
+                    "target_id": "everyman_character",
+                    "action_type": "react",
+                    "trigger_word": "dissolving",
+                    "start_frame": 690,
+                    "end_frame": 720
                 }
             ],
             "effects": [
-                "dust_particles_01"
+                "particles"
             ],
-            "transition": "crossfade"
-        },
-        {
-            "shot_id": "shot_06",
-            "start_frame": 1350,
-            "end_frame": 1650,
-            "environment_id": "stock_market_trading_floor_001",
-            "lighting": "golden",
-            "camera": [
-                {
-                    "frame": 1350,
-                    "position": [
-                        0.0,
-                        3.5,
-                        7.0
-                    ],
-                    "look_at": [
-                        0.0,
-                        1.5,
-                        0.0
-                    ],
-                    "fov": 40.0,
-                    "roll": 0.0,
-                    "easing": "ease-out"
-                },
-                {
-                    "frame": 1650,
-                    "position": [
-                        0.0,
-                        2.5,
-                        4.5
-                    ],
-                    "look_at": [
-                        0.0,
-                        1.5,
-                        0.0
-                    ],
-                    "fov": 40.0,
-                    "roll": 0.0,
-                    "easing": "ease-out"
-                }
-            ],
-            "characters": [
-                {
-                    "asset_id": "polygon_avatars_001",
-                    "position": [
-                        -1.5,
-                        0.0,
-                        0.0
-                    ],
-                    "scale": 1.0,
-                    "expression": "neutral",
-                    "pose": "standing",
-                    "facing": "right"
-                },
-                {
-                    "asset_id": "npcs_01",
-                    "position": [
-                        1.5,
-                        0.0,
-                        0.0
-                    ],
-                    "scale": 1.0,
-                    "expression": "neutral",
-                    "pose": "standing",
-                    "facing": "left"
-                }
-            ],
-            "actions": [
-                {
-                    "description": "Avatars and NPCs operate terminal desks beneath a massive stock market ticker board displaying flashing digital prices."
-                }
-            ],
-            "effects": [
-                "dust_particles_01"
-            ],
-            "transition": "hard_cut"
+            "transition": "cut"
         }
     ]
 }

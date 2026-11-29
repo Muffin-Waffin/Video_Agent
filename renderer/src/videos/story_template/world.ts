@@ -2,6 +2,8 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { staticFile } from "remotion";
 import { LIGHTS } from "./lights";
+import { TONE, twoTone } from "./shade";
+import { NOINK } from "./ink";
 import { buildWorld, KENNEY_ASSETS, Kit } from "./build";
 import { buildCast } from "./cast";
 import { Light, SHOTS, camAt } from "./story";
@@ -66,6 +68,23 @@ export class World {
 
     this.worldCtrl = buildWorld(this.root, kit);
     this.castCtrl = buildCast(this.root);
+
+    // Apply BridgeShort two-tone cartoon shading to all 3D world/Kenney meshes (skipping NOINK character cards)
+    this.root.traverse((obj) => {
+      if ((obj as THREE.Mesh).isMesh && !obj.layers.isEnabled(NOINK)) {
+        const mesh = obj as THREE.Mesh;
+        if (mesh.material instanceof THREE.MeshStandardMaterial) {
+          mesh.material = twoTone(
+            new THREE.MeshLambertMaterial({
+              color: mesh.material.color,
+              map: mesh.material.map,
+            })
+          );
+          mesh.castShadow = true;
+          mesh.receiveShadow = true;
+        }
+      }
+    });
   }
 
   update(id: number, f: number, cam: THREE.PerspectiveCamera, scene: THREE.Scene): THREE.Vector3 {
@@ -75,6 +94,12 @@ export class World {
     if (this.lastPreset !== preset) {
       this.lastPreset = preset;
       const l = LIGHTS[preset];
+      TONE.uLitCol.value.set(...l.lit);
+      TONE.uShadeCol.value.set(...l.shade);
+      TONE.uShadeLift.value.set(...l.lift);
+      TONE.uLambert.value = l.lambert;
+      TONE.uSideK.value = l.sideK;
+      TONE.uTerm.value = l.term;
       this.skyMat.uniforms.uTop.value.set(l.top);
       this.skyMat.uniforms.uHor.value.set(l.hor);
       this.dirLight.color.setRGB(l.lit[0], l.lit[1], l.lit[2]);

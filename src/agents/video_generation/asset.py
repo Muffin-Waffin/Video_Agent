@@ -1,9 +1,11 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 from typing import NotRequired, TypedDict
 from langchain_chroma import Chroma
+from langchain_nvidia_ai_endpoints import ChatNVIDIA
 from rich import print
 from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate
@@ -128,7 +130,7 @@ class EntityState(TypedDict):
 
 
 llm = ChatGoogleGenerativeAI(
-    model="gemini-3.5-flash-lite",
+    model="gemini-3.5-flash",
     temperature=0.2,
 )
 
@@ -227,7 +229,17 @@ Return the result using the supplied AssetDesc schema.
     ]
 )
 
-asset_desc_llm = llm.with_structured_output(AssetDesc)
+desc_primary = ChatNVIDIA(
+    model="nvidia/nemotron-3-ultra-550b-a55b",
+    api_key=os.getenv("NVIDIA_API_KEY"),
+    temperature=1,
+    top_p=0.95,
+    max_tokens=16384,
+    chat_template_kwargs={"enable_thinking": True},
+).with_structured_output(AssetDesc).with_retry(stop_after_attempt=6, wait_exponential_jitter=True)
+
+desc_fallback = ChatGoogleGenerativeAI(model="gemini-3.5-flash", temperature=0.2).with_structured_output(AssetDesc)
+asset_desc_llm = desc_primary.with_fallbacks([desc_fallback])
 asset_chain = asset_description_prompt | asset_desc_llm
 
 

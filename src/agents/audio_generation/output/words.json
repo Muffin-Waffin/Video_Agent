@@ -1,905 +1,1241 @@
 [
   {
-    "word": "What",
+    "word": "We",
     "start": 0.0,
-    "end": 0.42,
+    "end": 0.38,
     "start_frame": 0,
-    "end_frame": 13
+    "end_frame": 11
   },
   {
-    "word": "happens",
-    "start": 0.42,
-    "end": 0.74,
-    "start_frame": 13,
-    "end_frame": 22
+    "word": "all",
+    "start": 0.38,
+    "end": 0.56,
+    "start_frame": 11,
+    "end_frame": 17
   },
   {
-    "word": "when",
-    "start": 0.74,
-    "end": 1.0,
-    "start_frame": 22,
-    "end_frame": 30
+    "word": "did",
+    "start": 0.56,
+    "end": 0.7,
+    "start_frame": 17,
+    "end_frame": 21
   },
   {
-    "word": "characters",
-    "start": 1.0,
-    "end": 1.44,
-    "start_frame": 30,
-    "end_frame": 43
+    "word": "it,",
+    "start": 0.7,
+    "end": 0.84,
+    "start_frame": 21,
+    "end_frame": 25
   },
   {
-    "word": "inside",
-    "start": 1.44,
-    "end": 1.96,
-    "start_frame": 43,
-    "end_frame": 59
+    "word": "but",
+    "start": 0.96,
+    "end": 1.04,
+    "start_frame": 29,
+    "end_frame": 31
   },
   {
-    "word": "a",
-    "start": 1.96,
-    "end": 2.12,
-    "start_frame": 59,
-    "end_frame": 64
+    "word": "did",
+    "start": 1.04,
+    "end": 1.2,
+    "start_frame": 31,
+    "end_frame": 36
   },
   {
-    "word": "video",
-    "start": 2.12,
-    "end": 2.34,
-    "start_frame": 64,
-    "end_frame": 70
+    "word": "blowing",
+    "start": 1.2,
+    "end": 1.5,
+    "start_frame": 36,
+    "end_frame": 45
+  },
+  {
+    "word": "into",
+    "start": 1.5,
+    "end": 1.78,
+    "start_frame": 45,
+    "end_frame": 53
+  },
+  {
+    "word": "old",
+    "start": 1.78,
+    "end": 2.06,
+    "start_frame": 53,
+    "end_frame": 62
   },
   {
     "word": "game",
-    "start": 2.34,
-    "end": 2.62,
+    "start": 2.06,
+    "end": 2.32,
+    "start_frame": 62,
+    "end_frame": 70
+  },
+  {
+    "word": "cartridges",
+    "start": 2.32,
+    "end": 2.74,
     "start_frame": 70,
-    "end_frame": 79
+    "end_frame": 82
   },
   {
-    "word": "start",
-    "start": 2.62,
-    "end": 2.94,
-    "start_frame": 79,
-    "end_frame": 88
+    "word": "actually",
+    "start": 2.74,
+    "end": 3.32,
+    "start_frame": 82,
+    "end_frame": 100
   },
   {
-    "word": "inventing",
-    "start": 2.94,
-    "end": 3.42,
-    "start_frame": 88,
-    "end_frame": 103
-  },
-  {
-    "word": "their",
-    "start": 3.42,
-    "end": 3.56,
-    "start_frame": 103,
-    "end_frame": 107
-  },
-  {
-    "word": "own",
-    "start": 3.56,
-    "end": 3.78,
-    "start_frame": 107,
-    "end_frame": 113
-  },
-  {
-    "word": "currency?",
-    "start": 3.78,
-    "end": 4.28,
-    "start_frame": 113,
-    "end_frame": 128
-  },
-  {
-    "word": "In",
-    "start": 4.84,
-    "end": 5.02,
-    "start_frame": 145,
-    "end_frame": 151
-  },
-  {
-    "word": "1998,",
-    "start": 5.02,
-    "end": 5.6,
-    "start_frame": 151,
-    "end_frame": 168
-  },
-  {
-    "word": "a",
-    "start": 6.22,
-    "end": 6.32,
-    "start_frame": 187,
-    "end_frame": 190
-  },
-  {
-    "word": "routine",
-    "start": 6.32,
-    "end": 6.6,
-    "start_frame": 190,
-    "end_frame": 198
-  },
-  {
-    "word": "debugging",
-    "start": 6.6,
-    "end": 7.1,
-    "start_frame": 198,
-    "end_frame": 213
-  },
-  {
-    "word": "session",
-    "start": 7.1,
-    "end": 7.58,
-    "start_frame": 213,
-    "end_frame": 227
-  },
-  {
-    "word": "revealed",
-    "start": 7.58,
-    "end": 7.92,
-    "start_frame": 227,
-    "end_frame": 238
-  },
-  {
-    "word": "a",
-    "start": 7.92,
-    "end": 8.14,
-    "start_frame": 238,
-    "end_frame": 244
-  },
-  {
-    "word": "terrifying",
-    "start": 8.14,
-    "end": 8.54,
-    "start_frame": 244,
-    "end_frame": 256
-  },
-  {
-    "word": "sight",
-    "start": 8.54,
-    "end": 8.98,
-    "start_frame": 256,
-    "end_frame": 269
-  },
-  {
-    "word": "inside",
-    "start": 8.98,
-    "end": 9.38,
-    "start_frame": 269,
-    "end_frame": 281
-  },
-  {
-    "word": "a",
-    "start": 9.38,
-    "end": 9.6,
-    "start_frame": 281,
-    "end_frame": 288
-  },
-  {
-    "word": "simple",
-    "start": 9.6,
-    "end": 9.86,
-    "start_frame": 288,
-    "end_frame": 296
-  },
-  {
-    "word": "test",
-    "start": 9.86,
-    "end": 10.12,
-    "start_frame": 296,
-    "end_frame": 304
-  },
-  {
-    "word": "environment.",
-    "start": 10.12,
-    "end": 10.68,
-    "start_frame": 304,
-    "end_frame": 320
-  },
-  {
-    "word": "Polygon",
-    "start": 11.3,
-    "end": 11.76,
-    "start_frame": 339,
-    "end_frame": 353
-  },
-  {
-    "word": "avatars",
-    "start": 11.76,
-    "end": 12.36,
-    "start_frame": 353,
-    "end_frame": 371
-  },
-  {
-    "word": "programmed",
-    "start": 12.36,
-    "end": 12.92,
-    "start_frame": 371,
-    "end_frame": 388
-  },
-  {
-    "word": "only",
-    "start": 12.92,
-    "end": 13.3,
-    "start_frame": 388,
-    "end_frame": 399
-  },
-  {
-    "word": "to",
-    "start": 13.3,
-    "end": 13.46,
-    "start_frame": 399,
-    "end_frame": 404
-  },
-  {
-    "word": "wander,",
-    "start": 13.46,
-    "end": 13.8,
-    "start_frame": 404,
-    "end_frame": 414
-  },
-  {
-    "word": "suddenly",
-    "start": 14.2,
-    "end": 14.42,
-    "start_frame": 426,
-    "end_frame": 433
-  },
-  {
-    "word": "stopped.",
-    "start": 14.42,
-    "end": 14.84,
-    "start_frame": 433,
-    "end_frame": 445
-  },
-  {
-    "word": "They",
-    "start": 15.32,
-    "end": 15.54,
-    "start_frame": 460,
-    "end_frame": 466
-  },
-  {
-    "word": "began",
-    "start": 15.54,
-    "end": 15.82,
-    "start_frame": 466,
-    "end_frame": 475
-  },
-  {
-    "word": "walking",
-    "start": 15.82,
-    "end": 16.14,
-    "start_frame": 475,
-    "end_frame": 484
-  },
-  {
-    "word": "up",
-    "start": 16.14,
-    "end": 16.34,
-    "start_frame": 484,
-    "end_frame": 490
-  },
-  {
-    "word": "to",
-    "start": 16.34,
-    "end": 16.46,
-    "start_frame": 490,
-    "end_frame": 494
-  },
-  {
-    "word": "each",
-    "start": 16.46,
-    "end": 16.62,
-    "start_frame": 494,
-    "end_frame": 499
-  },
-  {
-    "word": "other.",
-    "start": 16.62,
-    "end": 16.86,
-    "start_frame": 499,
-    "end_frame": 506
-  },
-  {
-    "word": "They",
-    "start": 17.28,
-    "end": 17.4,
-    "start_frame": 518,
-    "end_frame": 522
-  },
-  {
-    "word": "drew",
-    "start": 17.4,
-    "end": 17.56,
-    "start_frame": 522,
-    "end_frame": 527
-  },
-  {
-    "word": "tiny",
-    "start": 17.56,
-    "end": 17.94,
-    "start_frame": 527,
-    "end_frame": 538
-  },
-  {
-    "word": "digital",
-    "start": 17.94,
-    "end": 18.34,
-    "start_frame": 538,
-    "end_frame": 550
-  },
-  {
-    "word": "shapes",
-    "start": 18.34,
-    "end": 18.6,
-    "start_frame": 550,
-    "end_frame": 558
-  },
-  {
-    "word": "in",
-    "start": 18.6,
-    "end": 18.86,
-    "start_frame": 558,
-    "end_frame": 566
-  },
-  {
-    "word": "the",
-    "start": 18.86,
-    "end": 19.02,
-    "start_frame": 566,
-    "end_frame": 571
-  },
-  {
-    "word": "air,",
-    "start": 19.02,
-    "end": 19.2,
-    "start_frame": 571,
-    "end_frame": 576
-  },
-  {
-    "word": "handing",
-    "start": 19.56,
-    "end": 19.76,
-    "start_frame": 587,
-    "end_frame": 593
+    "word": "ruin",
+    "start": 3.32,
+    "end": 3.6,
+    "start_frame": 100,
+    "end_frame": 108
   },
   {
     "word": "them",
-    "start": 19.76,
-    "end": 19.94,
-    "start_frame": 593,
-    "end_frame": 598
+    "start": 3.6,
+    "end": 3.76,
+    "start_frame": 108,
+    "end_frame": 113
   },
   {
-    "word": "back",
-    "start": 19.94,
-    "end": 20.18,
-    "start_frame": 598,
-    "end_frame": 605
+    "word": "forever.",
+    "start": 3.76,
+    "end": 4.16,
+    "start_frame": 113,
+    "end_frame": 125
+  },
+  {
+    "word": "Back",
+    "start": 4.78,
+    "end": 4.96,
+    "start_frame": 143,
+    "end_frame": 149
+  },
+  {
+    "word": "in",
+    "start": 4.96,
+    "end": 5.12,
+    "start_frame": 149,
+    "end_frame": 154
+  },
+  {
+    "word": "1985,",
+    "start": 5.12,
+    "end": 5.78,
+    "start_frame": 154,
+    "end_frame": 173
+  },
+  {
+    "word": "living",
+    "start": 6.38,
+    "end": 6.52,
+    "start_frame": 191,
+    "end_frame": 196
+  },
+  {
+    "word": "room",
+    "start": 6.52,
+    "end": 6.78,
+    "start_frame": 196,
+    "end_frame": 203
+  },
+  {
+    "word": "carpets",
+    "start": 6.78,
+    "end": 7.26,
+    "start_frame": 203,
+    "end_frame": 218
+  },
+  {
+    "word": "were",
+    "start": 7.26,
+    "end": 7.42,
+    "start_frame": 218,
+    "end_frame": 223
+  },
+  {
+    "word": "war",
+    "start": 7.42,
+    "end": 7.64,
+    "start_frame": 223,
+    "end_frame": 229
+  },
+  {
+    "word": "zones",
+    "start": 7.64,
+    "end": 8.08,
+    "start_frame": 229,
+    "end_frame": 242
   },
   {
     "word": "and",
+    "start": 8.08,
+    "end": 8.28,
+    "start_frame": 242,
+    "end_frame": 248
+  },
+  {
+    "word": "gray",
+    "start": 8.28,
+    "end": 8.5,
+    "start_frame": 248,
+    "end_frame": 255
+  },
+  {
+    "word": "plastic",
+    "start": 8.5,
+    "end": 8.96,
+    "start_frame": 255,
+    "end_frame": 269
+  },
+  {
+    "word": "rectangles",
+    "start": 8.96,
+    "end": 9.6,
+    "start_frame": 269,
+    "end_frame": 288
+  },
+  {
+    "word": "held",
+    "start": 9.6,
+    "end": 9.84,
+    "start_frame": 288,
+    "end_frame": 295
+  },
+  {
+    "word": "the",
+    "start": 9.84,
+    "end": 10.04,
+    "start_frame": 295,
+    "end_frame": 301
+  },
+  {
+    "word": "key",
+    "start": 10.04,
+    "end": 10.2,
+    "start_frame": 301,
+    "end_frame": 306
+  },
+  {
+    "word": "to",
+    "start": 10.2,
+    "end": 10.38,
+    "start_frame": 306,
+    "end_frame": 311
+  },
+  {
+    "word": "pixelated",
+    "start": 10.38,
+    "end": 10.92,
+    "start_frame": 311,
+    "end_frame": 328
+  },
+  {
+    "word": "salvation.",
+    "start": 10.92,
+    "end": 11.48,
+    "start_frame": 328,
+    "end_frame": 344
+  },
+  {
+    "word": "When",
+    "start": 12.1,
+    "end": 12.34,
+    "start_frame": 363,
+    "end_frame": 370
+  },
+  {
+    "word": "the",
+    "start": 12.34,
+    "end": 12.44,
+    "start_frame": 370,
+    "end_frame": 373
+  },
+  {
+    "word": "screen",
+    "start": 12.44,
+    "end": 12.68,
+    "start_frame": 373,
+    "end_frame": 380
+  },
+  {
+    "word": "flashed",
+    "start": 12.68,
+    "end": 13.2,
+    "start_frame": 380,
+    "end_frame": 396
+  },
+  {
+    "word": "gray,",
+    "start": 13.2,
+    "end": 13.42,
+    "start_frame": 396,
+    "end_frame": 403
+  },
+  {
+    "word": "the",
+    "start": 13.7,
+    "end": 13.74,
+    "start_frame": 411,
+    "end_frame": 412
+  },
+  {
+    "word": "ritual",
+    "start": 13.74,
+    "end": 14.02,
+    "start_frame": 412,
+    "end_frame": 421
+  },
+  {
+    "word": "was",
+    "start": 14.02,
+    "end": 14.22,
+    "start_frame": 421,
+    "end_frame": 427
+  },
+  {
+    "word": "automatic.",
+    "start": 14.22,
+    "end": 14.66,
+    "start_frame": 427,
+    "end_frame": 440
+  },
+  {
+    "word": "Pull",
+    "start": 15.22,
+    "end": 15.42,
+    "start_frame": 457,
+    "end_frame": 463
+  },
+  {
+    "word": "it",
+    "start": 15.42,
+    "end": 15.56,
+    "start_frame": 463,
+    "end_frame": 467
+  },
+  {
+    "word": "out.",
+    "start": 15.56,
+    "end": 15.74,
+    "start_frame": 467,
+    "end_frame": 472
+  },
+  {
+    "word": "Take",
+    "start": 16.18,
+    "end": 16.3,
+    "start_frame": 485,
+    "end_frame": 489
+  },
+  {
+    "word": "a",
+    "start": 16.3,
+    "end": 16.44,
+    "start_frame": 489,
+    "end_frame": 493
+  },
+  {
+    "word": "deep",
+    "start": 16.44,
+    "end": 16.58,
+    "start_frame": 493,
+    "end_frame": 497
+  },
+  {
+    "word": "breath.",
+    "start": 16.58,
+    "end": 16.9,
+    "start_frame": 497,
+    "end_frame": 507
+  },
+  {
+    "word": "Exhale",
+    "start": 17.5,
+    "end": 17.8,
+    "start_frame": 525,
+    "end_frame": 534
+  },
+  {
+    "word": "a",
+    "start": 17.8,
+    "end": 18.02,
+    "start_frame": 534,
+    "end_frame": 541
+  },
+  {
+    "word": "direct",
+    "start": 18.02,
+    "end": 18.32,
+    "start_frame": 541,
+    "end_frame": 550
+  },
+  {
+    "word": "gale",
+    "start": 18.32,
+    "end": 18.72,
+    "start_frame": 550,
+    "end_frame": 562
+  },
+  {
+    "word": "-force",
+    "start": 18.72,
+    "end": 18.96,
+    "start_frame": 562,
+    "end_frame": 569
+  },
+  {
+    "word": "wind",
+    "start": 18.96,
+    "end": 19.36,
+    "start_frame": 569,
+    "end_frame": 581
+  },
+  {
+    "word": "straight",
+    "start": 19.36,
+    "end": 19.8,
+    "start_frame": 581,
+    "end_frame": 594
+  },
+  {
+    "word": "into",
+    "start": 19.8,
+    "end": 20.02,
+    "start_frame": 594,
+    "end_frame": 601
+  },
+  {
+    "word": "the",
+    "start": 20.02,
+    "end": 20.18,
+    "start_frame": 601,
+    "end_frame": 605
+  },
+  {
+    "word": "slot.",
     "start": 20.18,
-    "end": 20.36,
+    "end": 20.38,
     "start_frame": 605,
     "end_frame": 611
   },
   {
-    "word": "forth.",
-    "start": 20.36,
-    "end": 20.7,
-    "start_frame": 611,
-    "end_frame": 621
+    "word": "Push",
+    "start": 20.88,
+    "end": 20.98,
+    "start_frame": 626,
+    "end_frame": 629
   },
   {
-    "word": "Then,",
-    "start": 21.18,
-    "end": 21.6,
-    "start_frame": 635,
-    "end_frame": 648
+    "word": "it",
+    "start": 20.98,
+    "end": 21.14,
+    "start_frame": 629,
+    "end_frame": 634
   },
   {
-    "word": "prices",
-    "start": 22.02,
-    "end": 22.3,
-    "start_frame": 661,
-    "end_frame": 669
+    "word": "back",
+    "start": 21.14,
+    "end": 21.3,
+    "start_frame": 634,
+    "end_frame": 639
   },
   {
-    "word": "fluctuated",
-    "start": 22.3,
-    "end": 23.0,
-    "start_frame": 669,
-    "end_frame": 690
+    "word": "in.",
+    "start": 21.3,
+    "end": 21.5,
+    "start_frame": 639,
+    "end_frame": 645
   },
   {
-    "word": "based",
-    "start": 23.0,
-    "end": 23.24,
-    "start_frame": 690,
+    "word": "It",
+    "start": 22.0,
+    "end": 22.16,
+    "start_frame": 660,
+    "end_frame": 665
+  },
+  {
+    "word": "worked.",
+    "start": 22.16,
+    "end": 22.42,
+    "start_frame": 665,
+    "end_frame": 673
+  },
+  {
+    "word": "But",
+    "start": 22.9,
+    "end": 23.1,
+    "start_frame": 687,
+    "end_frame": 693
+  },
+  {
+    "word": "we",
+    "start": 23.1,
+    "end": 23.22,
+    "start_frame": 693,
     "end_frame": 697
   },
   {
-    "word": "on",
-    "start": 23.24,
-    "end": 23.5,
+    "word": "weren't",
+    "start": 23.22,
+    "end": 23.46,
     "start_frame": 697,
-    "end_frame": 705
+    "end_frame": 704
   },
   {
-    "word": "supply",
-    "start": 23.5,
-    "end": 23.9,
-    "start_frame": 705,
-    "end_frame": 717
+    "word": "fixing",
+    "start": 23.46,
+    "end": 23.8,
+    "start_frame": 704,
+    "end_frame": 714
   },
   {
-    "word": "and",
-    "start": 23.9,
-    "end": 24.22,
-    "start_frame": 717,
+    "word": "anything.",
+    "start": 23.8,
+    "end": 24.24,
+    "start_frame": 714,
     "end_frame": 727
   },
   {
-    "word": "demand.",
-    "start": 24.22,
-    "end": 24.54,
-    "start_frame": 727,
-    "end_frame": 736
+    "word": "We",
+    "start": 24.84,
+    "end": 24.96,
+    "start_frame": 745,
+    "end_frame": 749
   },
   {
-    "word": "The",
-    "start": 25.12,
-    "end": 25.28,
-    "start_frame": 754,
-    "end_frame": 758
+    "word": "were",
+    "start": 24.96,
+    "end": 25.06,
+    "start_frame": 749,
+    "end_frame": 752
   },
   {
-    "word": "developers",
-    "start": 25.28,
-    "end": 25.68,
-    "start_frame": 758,
-    "end_frame": 770
-  },
-  {
-    "word": "never",
-    "start": 25.68,
-    "end": 26.1,
-    "start_frame": 770,
-    "end_frame": 783
-  },
-  {
-    "word": "coded",
-    "start": 26.1,
-    "end": 26.44,
-    "start_frame": 783,
-    "end_frame": 793
-  },
-  {
-    "word": "an",
-    "start": 26.44,
-    "end": 26.62,
-    "start_frame": 793,
-    "end_frame": 799
-  },
-  {
-    "word": "economy.",
-    "start": 26.62,
-    "end": 27.08,
-    "start_frame": 799,
-    "end_frame": 812
-  },
-  {
-    "word": "A",
-    "start": 27.77,
-    "end": 28.14,
-    "start_frame": 833,
-    "end_frame": 844
-  },
-  {
-    "word": "rounding",
-    "start": 28.14,
-    "end": 28.48,
-    "start_frame": 844,
-    "end_frame": 854
-  },
-  {
-    "word": "error",
-    "start": 28.48,
-    "end": 28.8,
-    "start_frame": 854,
-    "end_frame": 864
-  },
-  {
-    "word": "in",
-    "start": 28.8,
-    "end": 28.98,
-    "start_frame": 864,
-    "end_frame": 869
-  },
-  {
-    "word": "the",
-    "start": 28.98,
-    "end": 29.1,
-    "start_frame": 869,
-    "end_frame": 873
-  },
-  {
-    "word": "inventory",
-    "start": 29.1,
-    "end": 29.46,
-    "start_frame": 873,
-    "end_frame": 884
-  },
-  {
-    "word": "script",
-    "start": 29.46,
-    "end": 29.94,
-    "start_frame": 884,
-    "end_frame": 898
-  },
-  {
-    "word": "made",
-    "start": 29.94,
-    "end": 30.3,
-    "start_frame": 898,
-    "end_frame": 909
-  },
-  {
-    "word": "items",
-    "start": 30.3,
-    "end": 30.66,
-    "start_frame": 909,
-    "end_frame": 920
-  },
-  {
-    "word": "infinitely",
-    "start": 30.66,
-    "end": 31.26,
-    "start_frame": 920,
-    "end_frame": 938
-  },
-  {
-    "word": "replicable,",
-    "start": 31.26,
-    "end": 31.84,
-    "start_frame": 938,
-    "end_frame": 955
-  },
-  {
-    "word": "yet",
-    "start": 32.18,
-    "end": 32.4,
-    "start_frame": 965,
-    "end_frame": 972
-  },
-  {
-    "word": "scarce.",
-    "start": 32.4,
-    "end": 32.82,
-    "start_frame": 972,
-    "end_frame": 985
-  },
-  {
-    "word": "The",
-    "start": 33.54,
-    "end": 33.7,
-    "start_frame": 1006,
-    "end_frame": 1011
-  },
-  {
-    "word": "NPCs",
-    "start": 33.7,
-    "end": 34.3,
-    "start_frame": 1011,
-    "end_frame": 1029
-  },
-  {
-    "word": "panicked,",
-    "start": 34.3,
-    "end": 34.76,
-    "start_frame": 1029,
-    "end_frame": 1043
-  },
-  {
-    "word": "assigned",
-    "start": 35.14,
-    "end": 35.5,
-    "start_frame": 1054,
-    "end_frame": 1065
-  },
-  {
-    "word": "arbitrary",
-    "start": 35.5,
-    "end": 35.9,
-    "start_frame": 1065,
-    "end_frame": 1077
-  },
-  {
-    "word": "value",
-    "start": 35.9,
-    "end": 36.4,
-    "start_frame": 1077,
-    "end_frame": 1092
-  },
-  {
-    "word": "to",
-    "start": 36.4,
-    "end": 36.56,
-    "start_frame": 1092,
-    "end_frame": 1097
-  },
-  {
-    "word": "polished",
-    "start": 36.56,
-    "end": 36.86,
-    "start_frame": 1097,
-    "end_frame": 1106
-  },
-  {
-    "word": "stones,",
-    "start": 36.86,
-    "end": 37.36,
-    "start_frame": 1106,
-    "end_frame": 1121
-  },
-  {
-    "word": "and",
-    "start": 37.76,
-    "end": 37.96,
-    "start_frame": 1133,
-    "end_frame": 1139
-  },
-  {
-    "word": "built",
-    "start": 37.96,
-    "end": 38.12,
-    "start_frame": 1139,
-    "end_frame": 1144
+    "word": "launching",
+    "start": 25.06,
+    "end": 25.44,
+    "start_frame": 752,
+    "end_frame": 763
   },
   {
     "word": "a",
-    "start": 38.12,
+    "start": 25.44,
+    "end": 25.66,
+    "start_frame": 763,
+    "end_frame": 770
+  },
+  {
+    "word": "microscopic",
+    "start": 25.66,
+    "end": 26.16,
+    "start_frame": 770,
+    "end_frame": 785
+  },
+  {
+    "word": "assault.",
+    "start": 26.16,
+    "end": 26.68,
+    "start_frame": 785,
+    "end_frame": 800
+  },
+  {
+    "word": "Human",
+    "start": 27.52,
+    "end": 27.86,
+    "start_frame": 826,
+    "end_frame": 836
+  },
+  {
+    "word": "breath",
+    "start": 27.86,
+    "end": 28.16,
+    "start_frame": 836,
+    "end_frame": 845
+  },
+  {
+    "word": "is",
+    "start": 28.16,
+    "end": 28.4,
+    "start_frame": 845,
+    "end_frame": 852
+  },
+  {
+    "word": "loaded",
+    "start": 28.4,
+    "end": 28.64,
+    "start_frame": 852,
+    "end_frame": 859
+  },
+  {
+    "word": "with",
+    "start": 28.64,
+    "end": 28.94,
+    "start_frame": 859,
+    "end_frame": 868
+  },
+  {
+    "word": "warm",
+    "start": 28.94,
+    "end": 29.18,
+    "start_frame": 868,
+    "end_frame": 875
+  },
+  {
+    "word": "moisture,",
+    "start": 29.18,
+    "end": 29.64,
+    "start_frame": 875,
+    "end_frame": 889
+  },
+  {
+    "word": "sugars,",
+    "start": 30.14,
+    "end": 30.3,
+    "start_frame": 904,
+    "end_frame": 909
+  },
+  {
+    "word": "and",
+    "start": 30.6,
+    "end": 30.7,
+    "start_frame": 918,
+    "end_frame": 921
+  },
+  {
+    "word": "acids.",
+    "start": 30.7,
+    "end": 31.16,
+    "start_frame": 921,
+    "end_frame": 935
+  },
+  {
+    "word": "Firing",
+    "start": 31.86,
+    "end": 32.12,
+    "start_frame": 956,
+    "end_frame": 964
+  },
+  {
+    "word": "that",
+    "start": 32.12,
+    "end": 32.32,
+    "start_frame": 964,
+    "end_frame": 970
+  },
+  {
+    "word": "tropical",
+    "start": 32.32,
+    "end": 32.7,
+    "start_frame": 970,
+    "end_frame": 981
+  },
+  {
+    "word": "storm",
+    "start": 32.7,
+    "end": 33.08,
+    "start_frame": 981,
+    "end_frame": 992
+  },
+  {
+    "word": "into",
+    "start": 33.08,
+    "end": 33.38,
+    "start_frame": 992,
+    "end_frame": 1001
+  },
+  {
+    "word": "a",
+    "start": 33.38,
+    "end": 33.52,
+    "start_frame": 1001,
+    "end_frame": 1006
+  },
+  {
+    "word": "cartridge",
+    "start": 33.52,
+    "end": 33.82,
+    "start_frame": 1006,
+    "end_frame": 1015
+  },
+  {
+    "word": "slot",
+    "start": 33.82,
+    "end": 34.2,
+    "start_frame": 1015,
+    "end_frame": 1026
+  },
+  {
+    "word": "sent",
+    "start": 34.2,
+    "end": 34.82,
+    "start_frame": 1026,
+    "end_frame": 1045
+  },
+  {
+    "word": "tiny",
+    "start": 34.82,
+    "end": 35.12,
+    "start_frame": 1045,
+    "end_frame": 1054
+  },
+  {
+    "word": "droplets",
+    "start": 35.12,
+    "end": 35.52,
+    "start_frame": 1054,
+    "end_frame": 1066
+  },
+  {
+    "word": "crashing",
+    "start": 35.52,
+    "end": 35.98,
+    "start_frame": 1066,
+    "end_frame": 1079
+  },
+  {
+    "word": "onto",
+    "start": 35.98,
+    "end": 36.26,
+    "start_frame": 1079,
+    "end_frame": 1088
+  },
+  {
+    "word": "delicate",
+    "start": 36.26,
+    "end": 36.6,
+    "start_frame": 1088,
+    "end_frame": 1098
+  },
+  {
+    "word": "copper",
+    "start": 36.6,
+    "end": 37.0,
+    "start_frame": 1098,
+    "end_frame": 1110
+  },
+  {
+    "word": "pins",
+    "start": 37.0,
+    "end": 37.34,
+    "start_frame": 1110,
+    "end_frame": 1120
+  },
+  {
+    "word": "like",
+    "start": 37.34,
+    "end": 37.78,
+    "start_frame": 1120,
+    "end_frame": 1133
+  },
+  {
+    "word": "microscopic",
+    "start": 37.78,
     "end": 38.28,
-    "start_frame": 1144,
+    "start_frame": 1133,
     "end_frame": 1148
   },
   {
-    "word": "working",
+    "word": "acid",
     "start": 38.28,
-    "end": 38.54,
+    "end": 38.84,
     "start_frame": 1148,
-    "end_frame": 1156
+    "end_frame": 1165
   },
   {
-    "word": "stock",
-    "start": 38.54,
-    "end": 38.86,
-    "start_frame": 1156,
-    "end_frame": 1166
+    "word": "rain.",
+    "start": 38.84,
+    "end": 39.18,
+    "start_frame": 1165,
+    "end_frame": 1175
   },
   {
-    "word": "market",
-    "start": 38.86,
-    "end": 39.2,
-    "start_frame": 1166,
-    "end_frame": 1176
+    "word": "Instantly,",
+    "start": 39.78,
+    "end": 40.4,
+    "start_frame": 1193,
+    "end_frame": 1212
   },
   {
-    "word": "overnight.",
-    "start": 39.2,
-    "end": 39.7,
-    "start_frame": 1176,
-    "end_frame": 1191
+    "word": "the",
+    "start": 40.82,
+    "end": 40.9,
+    "start_frame": 1225,
+    "end_frame": 1227
+  },
+  {
+    "word": "oxygen",
+    "start": 40.9,
+    "end": 41.32,
+    "start_frame": 1227,
+    "end_frame": 1240
+  },
+  {
+    "word": "went",
+    "start": 41.32,
+    "end": 41.56,
+    "start_frame": 1240,
+    "end_frame": 1247
+  },
+  {
+    "word": "to",
+    "start": 41.56,
+    "end": 41.72,
+    "start_frame": 1247,
+    "end_frame": 1252
+  },
+  {
+    "word": "work.",
+    "start": 41.72,
+    "end": 41.94,
+    "start_frame": 1252,
+    "end_frame": 1258
   },
   {
     "word": "The",
-    "start": 40.34,
-    "end": 40.52,
-    "start_frame": 1210,
-    "end_frame": 1216
-  },
-  {
-    "word": "glitch",
-    "start": 40.52,
-    "end": 40.7,
-    "start_frame": 1216,
-    "end_frame": 1221
-  },
-  {
-    "word": "proved",
-    "start": 40.7,
-    "end": 41.12,
-    "start_frame": 1221,
-    "end_frame": 1234
-  },
-  {
-    "word": "that",
-    "start": 41.12,
-    "end": 41.36,
-    "start_frame": 1234,
-    "end_frame": 1241
-  },
-  {
-    "word": "complex",
-    "start": 41.36,
-    "end": 41.82,
-    "start_frame": 1241,
-    "end_frame": 1255
-  },
-  {
-    "word": "economic",
-    "start": 41.82,
-    "end": 42.36,
-    "start_frame": 1255,
-    "end_frame": 1271
-  },
-  {
-    "word": "behaviors",
-    "start": 42.36,
-    "end": 42.94,
+    "start": 42.38,
+    "end": 42.7,
     "start_frame": 1271,
-    "end_frame": 1288
+    "end_frame": 1281
   },
   {
-    "word": "naturally",
-    "start": 42.94,
-    "end": 43.56,
-    "start_frame": 1288,
-    "end_frame": 1307
+    "word": "copper",
+    "start": 42.7,
+    "end": 42.98,
+    "start_frame": 1281,
+    "end_frame": 1289
   },
   {
-    "word": "emerge",
-    "start": 43.56,
-    "end": 43.94,
-    "start_frame": 1307,
-    "end_frame": 1318
+    "word": "began",
+    "start": 42.98,
+    "end": 43.28,
+    "start_frame": 1289,
+    "end_frame": 1298
   },
   {
-    "word": "from",
-    "start": 43.94,
-    "end": 44.26,
-    "start_frame": 1318,
-    "end_frame": 1328
+    "word": "to",
+    "start": 43.28,
+    "end": 43.54,
+    "start_frame": 1298,
+    "end_frame": 1306
   },
   {
-    "word": "simple",
-    "start": 44.26,
-    "end": 44.66,
-    "start_frame": 1328,
-    "end_frame": 1340
+    "word": "oxidize,",
+    "start": 43.54,
+    "end": 44.14,
+    "start_frame": 1306,
+    "end_frame": 1324
   },
   {
-    "word": "algorithmic",
-    "start": 44.66,
-    "end": 45.32,
-    "start_frame": 1340,
-    "end_frame": 1360
+    "word": "forming",
+    "start": 44.48,
+    "end": 44.7,
+    "start_frame": 1334,
+    "end_frame": 1341
   },
   {
-    "word": "rules.",
-    "start": 45.32,
-    "end": 45.62,
-    "start_frame": 1360,
-    "end_frame": 1369
+    "word": "a",
+    "start": 44.7,
+    "end": 44.88,
+    "start_frame": 1341,
+    "end_frame": 1346
   },
   {
-    "word": "Today,",
-    "start": 46.26,
-    "end": 46.56,
-    "start_frame": 1388,
-    "end_frame": 1397
+    "word": "stubborn,",
+    "start": 44.88,
+    "end": 45.22,
+    "start_frame": 1346,
+    "end_frame": 1357
   },
   {
-    "word": "game",
-    "start": 47.16,
-    "end": 47.32,
-    "start_frame": 1415,
-    "end_frame": 1420
+    "word": "insulating",
+    "start": 45.58,
+    "end": 45.98,
+    "start_frame": 1367,
+    "end_frame": 1379
   },
   {
-    "word": "designers",
-    "start": 47.32,
-    "end": 47.8,
-    "start_frame": 1420,
-    "end_frame": 1434
+    "word": "crust",
+    "start": 45.98,
+    "end": 46.32,
+    "start_frame": 1379,
+    "end_frame": 1390
   },
   {
-    "word": "intentionally",
-    "start": 47.8,
-    "end": 48.58,
-    "start_frame": 1434,
-    "end_frame": 1457
+    "word": "of",
+    "start": 46.32,
+    "end": 46.64,
+    "start_frame": 1390,
+    "end_frame": 1399
   },
   {
-    "word": "inject",
-    "start": 48.58,
-    "end": 48.94,
-    "start_frame": 1457,
-    "end_frame": 1468
+    "word": "green",
+    "start": 46.64,
+    "end": 46.92,
+    "start_frame": 1399,
+    "end_frame": 1408
   },
   {
-    "word": "that",
-    "start": 48.94,
-    "end": 49.26,
-    "start_frame": 1468,
-    "end_frame": 1478
-  },
-  {
-    "word": "exact",
-    "start": 49.26,
-    "end": 49.68,
-    "start_frame": 1478,
-    "end_frame": 1490
-  },
-  {
-    "word": "math",
-    "start": 49.68,
-    "end": 49.94,
-    "start_frame": 1490,
-    "end_frame": 1498
-  },
-  {
-    "word": "error,",
-    "start": 49.94,
-    "end": 50.3,
-    "start_frame": 1498,
-    "end_frame": 1509
-  },
-  {
-    "word": "proving",
-    "start": 50.84,
-    "end": 51.08,
-    "start_frame": 1525,
-    "end_frame": 1532
+    "word": "rust",
+    "start": 46.92,
+    "end": 47.4,
+    "start_frame": 1408,
+    "end_frame": 1422
   },
   {
     "word": "that",
-    "start": 51.08,
-    "end": 51.32,
-    "start_frame": 1532,
-    "end_frame": 1540
+    "start": 47.4,
+    "end": 47.72,
+    "start_frame": 1422,
+    "end_frame": 1432
   },
   {
-    "word": "even",
-    "start": 51.32,
+    "word": "blocked",
+    "start": 47.72,
+    "end": 47.96,
+    "start_frame": 1432,
+    "end_frame": 1439
+  },
+  {
+    "word": "electrical",
+    "start": 47.96,
+    "end": 48.54,
+    "start_frame": 1439,
+    "end_frame": 1456
+  },
+  {
+    "word": "signals",
+    "start": 48.54,
+    "end": 49.0,
+    "start_frame": 1456,
+    "end_frame": 1470
+  },
+  {
+    "word": "entirely.",
+    "start": 49.0,
+    "end": 49.7,
+    "start_frame": 1470,
+    "end_frame": 1491
+  },
+  {
+    "word": "Blowing",
+    "start": 50.46,
+    "end": 50.8,
+    "start_frame": 1514,
+    "end_frame": 1524
+  },
+  {
+    "word": "only",
+    "start": 50.8,
+    "end": 51.2,
+    "start_frame": 1524,
+    "end_frame": 1536
+  },
+  {
+    "word": "cleared",
+    "start": 51.2,
+    "end": 51.48,
+    "start_frame": 1536,
+    "end_frame": 1544
+  },
+  {
+    "word": "the",
+    "start": 51.48,
     "end": 51.68,
-    "start_frame": 1540,
+    "start_frame": 1544,
     "end_frame": 1550
   },
   {
-    "word": "artificial",
+    "word": "dust",
     "start": 51.68,
-    "end": 52.2,
+    "end": 51.9,
     "start_frame": 1550,
-    "end_frame": 1566
+    "end_frame": 1557
   },
   {
-    "word": "people",
-    "start": 52.2,
-    "end": 52.68,
-    "start_frame": 1566,
-    "end_frame": 1580
+    "word": "temporarily",
+    "start": 51.9,
+    "end": 52.58,
+    "start_frame": 1557,
+    "end_frame": 1577
   },
   {
-    "word": "eventually",
-    "start": 52.68,
-    "end": 53.2,
-    "start_frame": 1580,
-    "end_frame": 1596
+    "word": "by",
+    "start": 52.58,
+    "end": 53.12,
+    "start_frame": 1577,
+    "end_frame": 1594
   },
   {
-    "word": "invent",
-    "start": 53.2,
-    "end": 53.6,
-    "start_frame": 1596,
-    "end_frame": 1608
+    "word": "adding",
+    "start": 53.12,
+    "end": 53.44,
+    "start_frame": 1594,
+    "end_frame": 1603
   },
   {
-    "word": "capitalism.",
-    "start": 53.6,
-    "end": 54.36,
-    "start_frame": 1608,
-    "end_frame": 1631
+    "word": "more",
+    "start": 53.44,
+    "end": 53.7,
+    "start_frame": 1603,
+    "end_frame": 1611
+  },
+  {
+    "word": "future",
+    "start": 53.7,
+    "end": 54.1,
+    "start_frame": 1611,
+    "end_frame": 1623
+  },
+  {
+    "word": "corrosion.",
+    "start": 54.1,
+    "end": 54.52,
+    "start_frame": 1623,
+    "end_frame": 1636
+  },
+  {
+    "word": "Nintendo",
+    "start": 55.48,
+    "end": 55.88,
+    "start_frame": 1664,
+    "end_frame": 1676
+  },
+  {
+    "word": "and",
+    "start": 55.88,
+    "end": 56.36,
+    "start_frame": 1676,
+    "end_frame": 1691
+  },
+  {
+    "word": "hardware",
+    "start": 56.36,
+    "end": 56.7,
+    "start_frame": 1691,
+    "end_frame": 1701
+  },
+  {
+    "word": "preservationists",
+    "start": 56.7,
+    "end": 57.7,
+    "start_frame": 1701,
+    "end_frame": 1731
+  },
+  {
+    "word": "later",
+    "start": 57.7,
+    "end": 58.1,
+    "start_frame": 1731,
+    "end_frame": 1743
+  },
+  {
+    "word": "warned",
+    "start": 58.1,
+    "end": 58.48,
+    "start_frame": 1743,
+    "end_frame": 1754
+  },
+  {
+    "word": "against",
+    "start": 58.48,
+    "end": 58.86,
+    "start_frame": 1754,
+    "end_frame": 1766
+  },
+  {
+    "word": "the",
+    "start": 58.86,
+    "end": 59.04,
+    "start_frame": 1766,
+    "end_frame": 1771
+  },
+  {
+    "word": "practice",
+    "start": 59.04,
+    "end": 59.44,
+    "start_frame": 1771,
+    "end_frame": 1783
+  },
+  {
+    "word": "proving",
+    "start": 59.44,
+    "end": 60.18,
+    "start_frame": 1783,
+    "end_frame": 1805
+  },
+  {
+    "word": "that",
+    "start": 60.18,
+    "end": 60.48,
+    "start_frame": 1805,
+    "end_frame": 1814
+  },
+  {
+    "word": "mechanical",
+    "start": 60.48,
+    "end": 60.94,
+    "start_frame": 1814,
+    "end_frame": 1828
+  },
+  {
+    "word": "friction",
+    "start": 60.94,
+    "end": 61.46,
+    "start_frame": 1828,
+    "end_frame": 1844
+  },
+  {
+    "word": "and",
+    "start": 61.46,
+    "end": 61.86,
+    "start_frame": 1844,
+    "end_frame": 1856
+  },
+  {
+    "word": "proper",
+    "start": 61.86,
+    "end": 62.26,
+    "start_frame": 1856,
+    "end_frame": 1868
+  },
+  {
+    "word": "isopropyl",
+    "start": 62.26,
+    "end": 62.94,
+    "start_frame": 1868,
+    "end_frame": 1888
+  },
+  {
+    "word": "alcohol",
+    "start": 62.94,
+    "end": 63.24,
+    "start_frame": 1888,
+    "end_frame": 1897
+  },
+  {
+    "word": "cleaning",
+    "start": 63.24,
+    "end": 63.74,
+    "start_frame": 1897,
+    "end_frame": 1912
+  },
+  {
+    "word": "were",
+    "start": 63.74,
+    "end": 64.1,
+    "start_frame": 1912,
+    "end_frame": 1923
+  },
+  {
+    "word": "far",
+    "start": 64.1,
+    "end": 64.38,
+    "start_frame": 1923,
+    "end_frame": 1931
+  },
+  {
+    "word": "superior.",
+    "start": 64.38,
+    "end": 64.92,
+    "start_frame": 1931,
+    "end_frame": 1948
+  },
+  {
+    "word": "So",
+    "start": 65.52,
+    "end": 65.8,
+    "start_frame": 1966,
+    "end_frame": 1974
+  },
+  {
+    "word": "that",
+    "start": 65.8,
+    "end": 65.98,
+    "start_frame": 1974,
+    "end_frame": 1979
+  },
+  {
+    "word": "ancient",
+    "start": 65.98,
+    "end": 66.38,
+    "start_frame": 1979,
+    "end_frame": 1991
+  },
+  {
+    "word": "breath",
+    "start": 66.38,
+    "end": 66.68,
+    "start_frame": 1991,
+    "end_frame": 2000
+  },
+  {
+    "word": "didn't",
+    "start": 66.68,
+    "end": 67.08,
+    "start_frame": 2000,
+    "end_frame": 2012
+  },
+  {
+    "word": "save",
+    "start": 67.08,
+    "end": 67.3,
+    "start_frame": 2012,
+    "end_frame": 2019
+  },
+  {
+    "word": "your",
+    "start": 67.3,
+    "end": 67.5,
+    "start_frame": 2019,
+    "end_frame": 2025
+  },
+  {
+    "word": "save",
+    "start": 67.5,
+    "end": 67.78,
+    "start_frame": 2025,
+    "end_frame": 2033
+  },
+  {
+    "word": "file.",
+    "start": 67.78,
+    "end": 68.12,
+    "start_frame": 2033,
+    "end_frame": 2044
+  },
+  {
+    "word": "It",
+    "start": 68.72,
+    "end": 68.88,
+    "start_frame": 2062,
+    "end_frame": 2066
+  },
+  {
+    "word": "was",
+    "start": 68.88,
+    "end": 68.98,
+    "start_frame": 2066,
+    "end_frame": 2069
+  },
+  {
+    "word": "slowly",
+    "start": 68.98,
+    "end": 69.44,
+    "start_frame": 2069,
+    "end_frame": 2083
+  },
+  {
+    "word": "dissolving",
+    "start": 69.44,
+    "end": 69.98,
+    "start_frame": 2083,
+    "end_frame": 2099
+  },
+  {
+    "word": "it.",
+    "start": 69.98,
+    "end": 70.2,
+    "start_frame": 2099,
+    "end_frame": 2106
   }
 ]

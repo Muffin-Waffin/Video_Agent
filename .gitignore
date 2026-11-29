@@ -12,3 +12,9 @@ wheels/
 claude-animated-shorts/
 entity_extraction
 renderer/public/bridge/kenny
+*.mp4
+*.wav
+*.txt
+*.json
+*.jpg
+renderer/src/videos

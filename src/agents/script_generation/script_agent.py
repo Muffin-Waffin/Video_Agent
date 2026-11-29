@@ -43,7 +43,7 @@ load_dotenv()
 #   top_p=0.95,
 #   max_tokens=16384
 # )
-llm = ChatGoogleGenerativeAI(model = 'gemini-3.5-flash-lite', temperature = 0.8)
+llm = ChatGoogleGenerativeAI(model = 'gemini-3.5-flash', temperature = 0.8)
 # llm = ChatGroq(model="openai/gpt-oss-120b" , temperature=0.8 , max_tokens=15000)
 # llm = primary_llm.with_fallbacks([fallback_llm, fallback_llm_2])
 
@@ -51,7 +51,7 @@ llm = ChatGoogleGenerativeAI(model = 'gemini-3.5-flash-lite', temperature = 0.8)
 # fallback_llm_2 = ChatGroq(model="gpt-oss-20b" , temperature=0.8)
 
 # llm_eval = ChatNVIDIA(model="nvidia/nemotron-3.5-lightning-30b-a3b", temperature=0.1, max_tokens=16384)
-llm_eval = ChatGoogleGenerativeAI(model = 'gemini-3.5-flash-lite', temperature = 0.1)
+llm_eval = ChatGoogleGenerativeAI(model = 'gemini-3.5-flash', temperature = 0.1)
 # llm_eval = ChatGroq(model="openai/gpt-oss-120b" , temperature=0.1 , max_tokens=15000)
 
 highlight_llm = llm.with_structured_output(HighlightOutput, strict=True)

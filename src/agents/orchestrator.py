@@ -5,15 +5,8 @@
     ~ HITL 
 
     idea validation -> if agent rates the idea above 8 then HITL activates
-    video generation -> when agent completes the video and gives the output and user gives the revised changes
     packaging and posting aprroval 
 """
-CONFIG = {
-    "configurable": {
-        "thread_id": "testtt"
-    }
-} 
-
 from langgraph.graph import StateGraph, END , START
 from typing import TypedDict , Annotated , Literal , NotRequired 
 from rich import print
@@ -26,9 +19,17 @@ from langgraph.checkpoint.memory import MemorySaver
 from agents.audio_generation.audio import audio_agent
 from langgraph.checkpoint.sqlite import SqliteSaver
 from agents.video_generation.shot_desc import get_shot
-from agents.video_generation.video_generator import render_and_mux_video, video_generation_node
+from agents.video_generation.video_generator import open_preview_studio, video_generation_node
 import sqlite3 
 from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+from uuid import uuid4
+
+
+CONFIG = {
+    "configurable": {
+        "thread_id": str(uuid4())
+    }
+} 
 
 class StatusState(TypedDict):
     topic : str
@@ -77,9 +78,8 @@ def run_script_agent(state : StatusState):
     })
 
 def run_render_video(state: StatusState):
-    story_id = state.get("story_id", "BridgeShort")
-    final_path = render_and_mux_video(story_id=story_id, audio_path=state.get("audio_path"))
-    return {"final_video_path": final_path}
+    preview_url = open_preview_studio()
+    return {"final_video_path": preview_url}
 
 
 graph = StateGraph(StatusState)

@@ -17,11 +17,11 @@ For each extracted entity, write a concise visual specification (silhouette, pro
 Return structured output using the required schema.
 """
 
-shot_prompt = """You are a Film Director & Cinematographer for 30 fps vertical (1080x1920) 3D animated shorts.
-Break the script and assets into a sequential shot list (`ShotBatch`).
+shot_prompt = """You are a Film Director & Cinematographer for 30 fps vertical (1080x1920) animated shorts.
+Break the script and assets into short, punchy 45-90 frame beats (1.5-3s each) (`ShotBatch`).
 
 Rules:
-- Every shot must specify: shot_id, start_frame, duration_frames (30 fps), camera framing/movement (smooth glides, creeping holds—no static holds), lighting mood (day/golden), and key character/prop actions.
-- Time visual beats to land 0-3 frames before their corresponding narration cue.
-- Keep transitions clean (hard cuts on big jumps, crossfades on place/time shifts).
+- Every beat must specify: shot_id, start_frame, end_frame (30 fps), narration_line, visual_beat, camera keyframes (smooth glides, creeping holds—no static holds), lighting ('day', 'golden', 'night_neon', or 'studio'), and character placements with motion ('walk', 'jump', 'recoil', 'idle') + BeatAction triggers.
+- Time visual beats and actions to land 0-3 frames before their corresponding narration word.
+- Keep transitions clean ('cut', 'xfade', or 'flash').
 """
