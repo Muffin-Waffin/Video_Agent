@@ -3,15 +3,17 @@ from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_groq import ChatGroq
+from langchain_openai import ChatOpenAI
 
 from agents.single_shot_pipeline.models import AnimatedShortScript
 
 load_dotenv()
 
-_primary_llm = ChatGoogleGenerativeAI(
-    model="gemini-3.5-flash",
-    temperature=0.7,
+_primary_llm = ChatOpenAI(
+    model="DeepSeek-V4-Flash",
+    temperature=0.3,
     max_retries=4,
+    base_url="https://api.tokenlab.amd.com/v1",
 )
 _fallback_llm_2 = ChatGroq(
     model="openai/gpt-oss-120b",
