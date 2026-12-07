@@ -6,6 +6,7 @@ import threading
 import time
 from typing import Any
 from urllib.parse import urlencode
+from uuid import uuid4
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Request, status
 from fastapi.responses import RedirectResponse
@@ -221,6 +222,20 @@ def exchange_google_id_token(payload: GoogleIdTokenRequest) -> dict[str, Any]:
         email=info["email"],
         name=info.get("name"),
         picture=info.get("picture"),
+    )
+    bearer_token = create_session(user["id"])
+    return {"access_token": bearer_token, "token_type": "bearer", "user": user}
+
+
+@router.post("/guest")
+def guest_login() -> dict[str, Any]:
+    """Create an isolated guest user and issue a Bearer session token."""
+    guest_id = f"guest_{uuid4().hex[:12]}"
+    user = upsert_google_user(
+        google_sub=guest_id,
+        email=f"{guest_id}@guest.local",
+        name="Guest",
+        picture=None,
     )
     bearer_token = create_session(user["id"])
     return {"access_token": bearer_token, "token_type": "bearer", "user": user}

@@ -181,6 +181,10 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
 export const api = {
   health: () => request<{ status: string }>('/api/health'),
   authConfig: () => request<AuthConfig>('/api/auth/config'),
+  guestLogin: () =>
+    request<{ access_token: string; token_type: string; user: AuthUser }>('/api/auth/guest', {
+      method: 'POST',
+    }),
   me: () => request<AuthUser>('/api/auth/me'),
   logout: () => request<{ status: string }>('/api/auth/logout', { method: 'POST' }),
   listRuns: () => request<RunRecord[]>('/api/runs'),

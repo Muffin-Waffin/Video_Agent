@@ -157,6 +157,7 @@ export default function App() {
   const [authConfig, setAuthConfig] = useState<AuthConfig | null>(null);
   const [user, setUser] = useState<AuthUser | null>(null);
   const [authError, setAuthError] = useState<string | null>(null);
+  const [guestBusy, setGuestBusy] = useState(false);
 
   const [tab, setTab] = useState<'studio' | 'gallery' | 'config'>('studio');
   const [backendOk, setBackendOk] = useState<boolean | null>(null);
@@ -407,6 +408,21 @@ export default function App() {
     setTimeout(() => setCopied(false), 1800);
   }
 
+  async function handleGuestLogin() {
+    if (guestBusy) return;
+    setGuestBusy(true);
+    setAuthError(null);
+    try {
+      const res = await api.guestLogin();
+      setBearerToken(res.access_token);
+      setUser(res.user);
+    } catch (err) {
+      setAuthError(err instanceof Error ? err.message : 'Guest sign-in failed.');
+    } finally {
+      setGuestBusy(false);
+    }
+  }
+
   async function handleLogout() {
     try {
       await api.logout();
@@ -493,6 +509,22 @@ export default function App() {
             </svg>
             Continue with Google
           </a>
+
+          <div className="flex items-center gap-3 text-[11px] text-slate-500">
+            <div className="h-px flex-1 bg-white/10" />
+            <span>or</span>
+            <div className="h-px flex-1 bg-white/10" />
+          </div>
+
+          <button
+            type="button"
+            disabled={guestBusy}
+            onClick={handleGuestLogin}
+            className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 disabled:opacity-50 text-slate-200 font-medium text-sm border border-white/10 transition cursor-pointer"
+          >
+            {guestBusy && <Loader2 className="w-4 h-4 animate-spin" />}
+            Continue as Guest
+          </button>
 
           <p className="text-[11px] text-slate-500">
             Authenticated via Google OAuth 2.0 + Bearer token sessions.
