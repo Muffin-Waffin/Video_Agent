@@ -23,3 +23,4 @@ renderer/public/
 video_pipeline.db*
 chroma_db/
 src/agents/single_shot_pipeline/audio_generation/output/
+frontend/node_modules
