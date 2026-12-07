@@ -1,4 +1,4 @@
-# Single-Shot Video Agent (`single-shot` branch)
+# Single-Shot Video Agent
 
 Hybrid **Three.js + React/SVG** animated short-video pipeline orchestrated with **LangGraph** (with Human-in-the-Loop shot review), **Kokoro TTS + Faster-Whisper** word timings, **Remotion** rendering, and a **FastAPI** web studio UI.
 
